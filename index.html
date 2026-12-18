@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tree of Life — Interactive High-Resolution Explorer</title>
+  <style>
+    :root {
+      --bg: #f4f2ed;
+      --panel: rgba(255, 255, 255, 0.94);
+      --border: rgba(15, 23, 42, 0.12);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Viewport & Stage */
+    #viewport {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.6), transparent 60%),
+        var(--bg);
+    }
+    #viewport.dragging { cursor: grabbing; }
+    #stage {
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform-origin: 0 0;
+      will-change: transform;
+    }
+    #stage svg, #stage object {
+      display: block;
+      width: 3660px;
+      height: 4272px;
+      border-radius: 16px;
+      box-shadow: 0 24px 80px rgba(15, 23, 42, 0.14);
+      background: #fdfcfa;
+    }
+
+    /* Pulse highlight when flying to a searched organism */
+    @keyframes pulseRing {
+      0%   { stroke-width: 16px; stroke: #f59e0b; }
+      50%  { stroke-width: 28px; stroke: #0f766e; }
+      100% { stroke-width: 16px; stroke: #f59e0b; }
+    }
+    .org-node.search-hit .ring-outer {
+      animation: pulseRing 0.9s ease-in-out 3;
+    }
+
+    /* Top Toolbar */
+    .toolbar {
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: none;
+      z-index: 20;
+    }
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--panel);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 12px;
+      box-shadow: var(--shadow);
+      pointer-events: auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-right: 6px;
+    }
+    .brand-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0f766e, #15803d);
+    }
+    .brand h1 {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Search */
+    .search-wrap {
+      position: relative;
+      width: 280px;
+    }
+    #search-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      border-radius: 10px;
+      padding: 7px 12px 7px 32px;
+      font-size: 13px;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    #search-input:focus {
+      border-color: var(--accent);
+      background: #fff;
+    }
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      font-size: 13px;
+      pointer-events: none;
+    }
+    #search-results {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      max-height: 320px;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      display: none;
+      z-index: 30;
+    }
+    #search-results.open { display: block; }
+    .search-item {
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+      font-size: 13px;
+    }
+    .search-item:last-child { border-bottom: none; }
+    .search-item:hover, .search-item.active { background: #f1f5f9; }
+    .search-item .sci { font-style: italic; color: var(--muted); font-size: 12px; }
+    .search-item .clade-pill {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: #e2e8f0;
+      color: #334155;
+      flex-shrink: 0;
+    }
+
+    /* Controls */
+    .btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      border-radius: 9px;
+      padding: 6px 11px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.12s, border-color 0.12s;
+    }
+    .btn:hover { background: #f1f5f9; border-color: rgba(15,23,42,0.22); }
+    .zoom-readout {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      min-width: 48px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Hover Info Card */
+    #info-card {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      background: var(--panel);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+      z-index: 20;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+    #info-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #info-card .meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    #info-card .title {
+      font-size: 16px;
+      font-weight: 700;
+    }
+    #info-card .sci {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    #info-card .extract {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: #334155;
+      margin-bottom: 8px;
+    }
+    #info-card .cta {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .extinct-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: #1e293b;
+      color: #fff;
+      letter-spacing: 0.04em;
+    }
+
+    /* Bottom-right Hint */
+    .hint {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 12px;
+      color: var(--muted);
+      box-shadow: var(--shadow);
+      z-index: 15;
+    }
+
+    @media (max-width: 780px) {
+      .brand span, .hint { display: none; }
+      .search-wrap { width: 170px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-group">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <div>
+          <h1>Tree of Life</h1>
+          <span>142 species · Click any photo for Wikipedia</span>
+        </div>
+      </div>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="search-input" type="search" placeholder="Search species or clade (/)..." autocomplete="off" />
+        <div id="search-results"></div>
+      </div>
+    </div>
+
+    <div class="toolbar-group">
+      <button class="btn" id="zoom-out" title="Zoom out (−)">−</button>
+      <span class="zoom-readout" id="zoom-readout">100%</span>
+      <button class="btn" id="zoom-in" title="Zoom in (+)">+</button>
+      <button class="btn" id="zoom-fit" title="Fit to screen (0)">Fit</button>
+      <a class="btn" href="tree-of-life.svg" download="tree-of-life.svg" title="Download standalone SVG">↓ SVG</a>
+    </div>
+  </header>
+
+  <main id="viewport">
+    <div id="stage"></div>
+  </main>
+
+  <aside id="info-card" aria-live="polite">
+    <div class="meta">
+      <span class="title" id="card-title"></span>
+      <span class="extinct-tag" id="card-extinct" style="display:none">EXTINCT</span>
+    </div>
+    <div class="sci" id="card-sci"></div>
+    <div class="extract" id="card-extract"></div>
+    <div class="cta">Click medallion to open Wikipedia ↗</div>
+  </aside>
+
+  <div class="hint">Scroll to zoom · Drag to pan · Click any organism or clade for Wikipedia</div>
+
+  <script>
+    const SVG_W = 3660;
+    const SVG_H = 4272;
+    const MIN_SCALE = 0.12;
+    const MAX_SCALE = 4.5;
+
+    const viewport = document.getElementById("viewport");
+    const stage = document.getElementById("stage");
+    const zoomReadout = document.getElementById("zoom-readout");
+    const searchInput = document.getElementById("search-input");
+    const searchResults = document.getElementById("search-results");
+    const infoCard = document.getElementById("info-card");
+    const cardTitle = document.getElementById("card-title");
+    const cardSci = document.getElementById("card-sci");
+    const cardExtract = document.getElementById("card-extract");
+    const cardExtinct = document.getElementById("card-extinct");
+
+    let scale = 0.25;
+    let tx = 0;
+    let ty = 0;
+    let isDragging = false;
+    let didDrag = false;
+    let startX = 0;
+    let startY = 0;
+    let startTx = 0;
+    let startTy = 0;
+    let organisms = [];
+
+    function applyTransform(animate = false) {
+      stage.style.transition = animate ? "transform 0.42s cubic-bezier(0.22, 1, 0.36, 1)" : "none";
+      stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+      zoomReadout.textContent = `${Math.round(scale * 100)}%`;
+    }
+
+    function fitToScreen(animate = false) {
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const padTop = 78;
+      const pad = 28;
+      const availW = vw - pad * 2;
+      const availH = vh - padTop - pad;
+      scale = Math.min(availW / SVG_W, availH / SVG_H);
+      tx = (vw - SVG_W * scale) / 2;
+      ty = padTop + (availH - SVG_H * scale) / 2;
+      applyTransform(animate);
+    }
+
+    function zoomAt(factor, clientX, clientY, animate = false) {
+      const next = Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale * factor));
+      const ratio = next / scale;
+      tx = clientX - (clientX - tx) * ratio;
+      ty = clientY - (clientY - ty) * ratio;
+      scale = next;
+      applyTransform(animate);
+    }
+
+    function flyTo(cx, cy, targetScale = 1.15) {
+      scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, targetScale));
+      tx = window.innerWidth / 2 - cx * scale;
+      ty = window.innerHeight / 2 - cy * scale;
+      applyTransform(true);
+    }
+
+    // Pan & Zoom events
+    viewport.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.16 : 1 / 1.16;
+      zoomAt(factor, e.clientX, e.clientY, false);
+    }, { passive: false });
+
+    viewport.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0) return;
+      isDragging = true;
+      didDrag = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      startTx = tx;
+      startTy = ty;
+      viewport.classList.add("dragging");
+    });
+
+    window.addEventListener("pointermove", (e) => {
+      if (!isDragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      if (Math.hypot(dx, dy) > 5) didDrag = true;
+      tx = startTx + dx;
+      ty = startTy + dy;
+      applyTransform(false);
+    });
+
+    window.addEventListener("pointerup", () => {
+      if (!isDragging) return;
+      isDragging = false;
+      viewport.classList.remove("dragging");
+      // Reset didDrag on next tick so click handler can inspect it
+      setTimeout(() => { didDrag = false; }, 0);
+    });
+
+    // Prevent accidental Wikipedia navigation after a pan drag
+    stage.addEventListener("click", (e) => {
+      if (didDrag) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    }, true);
+
+    // Toolbar buttons
+    document.getElementById("zoom-in").addEventListener("click", () => {
+      zoomAt(1.35, window.innerWidth / 2, window.innerHeight / 2, true);
+    });
+    document.getElementById("zoom-out").addEventListener("click", () => {
+      zoomAt(1 / 1.35, window.innerWidth / 2, window.innerHeight / 2, true);
+    });
+    document.getElementById("zoom-fit").addEventListener("click", () => fitToScreen(true));
+
+    // Keyboard shortcuts
+    window.addEventListener("keydown", (e) => {
+      if (document.activeElement === searchInput) {
+        if (e.key === "Escape") {
+          searchInput.blur();
+          searchResults.classList.remove("open");
+        }
+        return;
+      }
+      if (e.key === "/") {
+        e.preventDefault();
+        searchInput.focus();
+      } else if (e.key === "+" || e.key === "=") {
+        zoomAt(1.3, window.innerWidth / 2, window.innerHeight / 2, true);
+      } else if (e.key === "-") {
+        zoomAt(1 / 1.3, window.innerWidth / 2, window.innerHeight / 2, true);
+      } else if (e.key === "0") {
+        fitToScreen(true);
+      }
+    });
+
+    // Search UI
+    function renderSearch(query) {
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        searchResults.classList.remove("open");
+        searchResults.innerHTML = "";
+        return;
+      }
+      const matches = organisms.filter(o =>
+        o.name.toLowerCase().includes(q) ||
+        o.sci.toLowerCase().includes(q) ||
+        o.clade.toLowerCase().includes(q)
+      ).slice(0, 12);
+
+      if (!matches.length) {
+        searchResults.innerHTML = `<div class="search-item"><span class="sci">No matches found</span></div>`;
+        searchResults.classList.add("open");
+        return;
+      }
+
+      searchResults.innerHTML = matches.map((o, idx) => `
+        <div class="search-item ${idx === 0 ? "active" : ""}" data-id="${o.id}">
+          <div>
+            <div><strong>${o.name}</strong></div>
+            <div class="sci">${o.sci}</div>
+          </div>
+          <span class="clade-pill">${o.clade.replace("_", " ")}</span>
+        </div>
+      `).join("");
+      searchResults.classList.add("open");
+
+      searchResults.querySelectorAll(".search-item[data-id]").forEach(el => {
+        el.addEventListener("click", () => selectOrganism(el.dataset.id));
+      });
+    }
+
+    function selectOrganism(id) {
+      const o = organisms.find(x => x.id === id);
+      if (!o) return;
+      searchResults.classList.remove("open");
+      searchInput.blur();
+      flyTo(o.cx, o.cy, 1.25);
+      o.el.classList.remove("search-hit");
+      void o.el.offsetWidth;
+      o.el.classList.add("search-hit");
+      showCard(o);
+    }
+
+    searchInput.addEventListener("input", () => renderSearch(searchInput.value));
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        const first = searchResults.querySelector(".search-item[data-id]");
+        if (first) selectOrganism(first.dataset.id);
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".search-wrap")) searchResults.classList.remove("open");
+    });
+
+    function showCard(o) {
+      cardTitle.textContent = o.name;
+      cardSci.textContent = o.sci;
+      cardExtract.textContent = o.extract || "Explore this species in detail on Wikipedia.";
+      cardExtinct.style.display = o.extinct ? "inline-block" : "none";
+      infoCard.classList.add("visible");
+    }
+
+    function wireInlineSvg(svgEl) {
+      const nodes = svgEl.querySelectorAll("a.org-node");
+      organisms = Array.from(nodes).map(el => ({
+        id: el.dataset.id,
+        name: el.dataset.name,
+        sci: el.dataset.sci,
+        clade: el.dataset.clade,
+        extinct: el.dataset.extinct === "true",
+        extract: el.dataset.extract || "",
+        cx: parseFloat(el.dataset.cx),
+        cy: parseFloat(el.dataset.cy),
+        el,
+      }));
+
+      organisms.forEach(o => {
+        o.el.addEventListener("mouseenter", () => showCard(o));
+        o.el.addEventListener("mouseleave", () => infoCard.classList.remove("visible"));
+      });
+    }
+
+    // Load standalone SVG inline (or fall back to <object> if opened via file://)
+    async function init() {
+      fitToScreen(false);
+      try {
+        const resp = await fetch("tree-of-life.svg");
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        const text = await resp.text();
+        stage.innerHTML = text;
+        const svgEl = stage.querySelector("svg");
+        if (svgEl) wireInlineSvg(svgEl);
+      } catch (err) {
+        stage.innerHTML = `<object data="tree-of-life.svg" type="image/svg+xml"></object>`;
+      }
+    }
+
+    window.addEventListener("resize", () => fitToScreen(false));
+    init();
+  </script>
+</body>
+</html>
