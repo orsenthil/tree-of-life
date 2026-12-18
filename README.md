@@ -3,10 +3,10 @@
 A scalable, high-resolution SVG Tree of Life (`3660 × 4272`) with **142 high-resolution organism photos**, **38 clade badges**, and **5 domain/era headers** — **185 clickable Wikipedia links** in total — paired with an interactive pan-and-zoom web viewer.
 
 ## Live Demo
-👉 **https://orsenthil.github.io/tree-of-life/**
+👉 **https://tree.learntosolveit.com/**
 
 Direct standalone SVG:
-👉 **https://orsenthil.github.io/tree-of-life/tree-of-life.svg**
+👉 **https://tree.learntosolveit.com/tree-of-life.svg**
 
 ## Features
 - **High-resolution zoomable SVG**: Crisp vector phylogenetic branches, typography, extinct `(E)` markers, and embedded 320×320 Wikipedia/Wikimedia Commons photos for all 142 organisms.
