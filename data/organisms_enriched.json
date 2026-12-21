@@ -12,7 +12,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Humanoid_robot",
     "extract": "A humanoid robot is a robot resembling the human body in shape. The design may be aimed at functional purposes, such as interacting with human tools and environments and working alongside humans, for experimental purposes, such as the study of bipedal locomotion, or for other...",
     "image_ok": true,
-    "image_file": "assets/images/computera_robot.jpg"
+    "image_file": "assets/images/computera_robot.jpg",
+    "origin_mya": 5e-05,
+    "end_mya": 0,
+    "origin_label": "1970s (Modern robotics)",
+    "end_label": "Present"
   },
   {
     "id": "computera_chip",
@@ -27,7 +31,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Integrated_circuit",
     "extract": "An integrated circuit (IC), also known as a microchip or simply chip, is a compact assembly of electronic circuits formed from various electronic components, such as transistors, resistors, and capacitors, and their interconnections. These components are fabricated onto a thin,...",
     "image_ok": true,
-    "image_file": "assets/images/computera_chip.jpg"
+    "image_file": "assets/images/computera_chip.jpg",
+    "origin_mya": 6.8e-05,
+    "end_mya": 0,
+    "origin_label": "1958 (Integrated circuit)",
+    "end_label": "Present"
   },
   {
     "id": "computera_tubes",
@@ -42,7 +50,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Vacuum-tube_computer",
     "extract": "A vacuum-tube computer, now termed a first-generation computer, is a computer that uses vacuum tubes for logic circuitry. While the history of mechanical aids to computation goes back centuries, if not millennia, the history of vacuum tube computers is confined to the middle of...",
     "image_ok": true,
-    "image_file": "assets/images/computera_tubes.jpg"
+    "image_file": "assets/images/computera_tubes.jpg",
+    "origin_mya": 8e-05,
+    "end_mya": 6e-05,
+    "origin_label": "1940s (ENIAC / Colossus)",
+    "end_label": "1960s (Transistor era)"
   },
   {
     "id": "lion",
@@ -57,7 +69,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lion",
     "extract": "The lion is a large cat of the genus Panthera that occurs in sub-Saharan Africa and India. It has a muscular, broad-chested body; a short, rounded head; round ears; and a dark, hairy tuft at the tip of its tail. It is sexually dimorphic; adult male lions are larger than females...",
     "image_ok": true,
-    "image_file": "assets/images/lion.jpg"
+    "image_file": "assets/images/lion.jpg",
+    "origin_mya": 1.8,
+    "end_mya": 0,
+    "origin_label": "~1.8 Ma (Early Pleistocene)",
+    "end_label": "Present"
   },
   {
     "id": "bear",
@@ -72,7 +88,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Bear",
     "extract": "Bears are carnivoran mammals of the family Ursidae. They are classified as caniforms within the suborder Caniformia. Although only eight species of bears are extant, they are widespread, appearing in a wide variety of habitats throughout most of the Northern Hemisphere and...",
     "image_ok": true,
-    "image_file": "assets/images/bear.jpg"
+    "image_file": "assets/images/bear.jpg",
+    "origin_mya": 20,
+    "end_mya": 0,
+    "origin_label": "~20 Ma (Early Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "seal",
@@ -87,7 +107,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Earless_seal",
     "extract": "The earless seals, also known as phocids or true seals, are one of the three main groups of mammals within the seal lineage, Pinnipedia. All true seals are members of the family Phocidae. They are sometimes called crawling seals to distinguish them from the fur seals and sea...",
     "image_ok": true,
-    "image_file": "assets/images/seal.jpg"
+    "image_file": "assets/images/seal.jpg",
+    "origin_mya": 23,
+    "end_mya": 0,
+    "origin_label": "~23 Ma (Early Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "horse",
@@ -102,7 +126,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Horse",
     "extract": "The horse is a domesticated, one-toed, hoofed mammal. It belongs to the taxonomic family Equidae and is one of two extant subspecies of Equus ferus. The horse has evolved over the past 45 to 55 million years from a small multi-toed creature, Eohippus, into the large single-toed...",
     "image_ok": true,
-    "image_file": "assets/images/horse.jpg"
+    "image_file": "assets/images/horse.jpg",
+    "origin_mya": 4.0,
+    "end_mya": 0,
+    "origin_label": "~4 Ma (Pliocene, Equus)",
+    "end_label": "Present"
   },
   {
     "id": "wolf",
@@ -117,7 +145,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Wolf",
     "extract": "The wolf, also known as the grey wolf or gray wolf, is a canine native to Eurasia and North America. More than thirty subspecies of Canis lupus have been recognized, including the dog and dingo, though grey wolves, as popularly understood, include only naturally occurring wild...",
     "image_ok": true,
-    "image_file": "assets/images/wolf.jpg"
+    "image_file": "assets/images/wolf.jpg",
+    "origin_mya": 1.0,
+    "end_mya": 0,
+    "origin_label": "~1 Ma (Pleistocene)",
+    "end_label": "Present"
   },
   {
     "id": "rhinoceros",
@@ -132,7 +164,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Rhinoceros",
     "extract": "A rhinoceros, commonly shortened to rhino, is a member of any of the five extant species of odd-toed ungulates (perissodactyls) in the family Rhinocerotidae. It is the only living family in the superfamily Rhinocerotoidea. Two of the extant species, the black rhinoceros and the...",
     "image_ok": true,
-    "image_file": "assets/images/rhinoceros.jpg"
+    "image_file": "assets/images/rhinoceros.jpg",
+    "origin_mya": 40,
+    "end_mya": 0,
+    "origin_label": "~40 Ma (Late Eocene)",
+    "end_label": "Present"
   },
   {
     "id": "sperm_whale",
@@ -147,7 +183,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sperm_whale",
     "extract": "The sperm whale or cachalot is the largest of the toothed whales and the largest toothed predator. It is the only living member of the genus Physeter and one of three extant species in the sperm whale superfamily Physeteroidea, along with the pygmy sperm whale and dwarf sperm...",
     "image_ok": true,
-    "image_file": "assets/images/sperm_whale.jpg"
+    "image_file": "assets/images/sperm_whale.jpg",
+    "origin_mya": 23,
+    "end_mya": 0,
+    "origin_label": "~23 Ma (Early Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "gemsbok",
@@ -162,7 +202,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Gemsbok",
     "extract": "The gemsbok is a large antelope in the genus Oryx. It is endemic to the dry and barren regions of Botswana, Namibia, South Africa and Zimbabwe, mainly inhabiting the Kalahari and Namib Deserts, areas in which it is supremely adapted for survival. Previously, some sources...",
     "image_ok": true,
-    "image_file": "assets/images/gemsbok.jpg"
+    "image_file": "assets/images/gemsbok.jpg",
+    "origin_mya": 2.5,
+    "end_mya": 0,
+    "origin_label": "~2.5 Ma (Early Pleistocene)",
+    "end_label": "Present"
   },
   {
     "id": "hippopotamus",
@@ -177,7 +221,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Hippopotamus",
     "extract": "The hippopotamus, often shortened to hippo, further qualified as the common hippopotamus, Nile hippopotamus and river hippopotamus, is a large semiaquatic mammal native to sub-Saharan Africa. It is one of only two extant species in the family Hippopotamidae, the other being the...",
     "image_ok": true,
-    "image_file": "assets/images/hippopotamus.jpg"
+    "image_file": "assets/images/hippopotamus.jpg",
+    "origin_mya": 16,
+    "end_mya": 0,
+    "origin_label": "~16 Ma (Middle Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "camel",
@@ -192,7 +240,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Camel",
     "extract": "A camel is an even-toed ungulate in the genus Camelus that bears distinctive fatty deposits known as \"humps\" on its back. Camels have long been domesticated and, as livestock, they provide food and textiles. Camels are working animals especially suited to their desert habitat...",
     "image_ok": true,
-    "image_file": "assets/images/camel.jpg"
+    "image_file": "assets/images/camel.jpg",
+    "origin_mya": 45,
+    "end_mya": 0,
+    "origin_label": "~45 Ma (Middle Eocene, Camelidae)",
+    "end_label": "Present"
   },
   {
     "id": "elephant",
@@ -207,7 +259,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/African_elephant",
     "extract": "African elephants are members of the genus Loxodonta comprising two living elephant species, the African bush elephant and the smaller African forest elephant. Both are social herbivores with grey skin. However, they differ in the size and colour of their tusks as well as the...",
     "image_ok": true,
-    "image_file": "assets/images/elephant.jpg"
+    "image_file": "assets/images/elephant.jpg",
+    "origin_mya": 7,
+    "end_mya": 0,
+    "origin_label": "~7 Ma (Late Miocene, Loxodonta)",
+    "end_label": "Present"
   },
   {
     "id": "aardvark",
@@ -222,7 +278,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Aardvark",
     "extract": "The aardvark is a medium-sized, burrowing, nocturnal mammal native to Africa. The aardvark is the only living member of the genus Orycteropus, the family Orycteropodidae and the order",
     "image_ok": true,
-    "image_file": "assets/images/aardvark.jpg"
+    "image_file": "assets/images/aardvark.jpg",
+    "origin_mya": 20,
+    "end_mya": 0,
+    "origin_label": "~20 Ma (Early Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "dugong",
@@ -237,7 +297,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Dugong",
     "extract": "The dugong is a marine mammal. It is one of four living species of the order Sirenia, which also includes three species of manatees. It is the only living representative of the once-diverse family Dugongidae; its closest modern relative, Steller's sea cow, was hunted to...",
     "image_ok": true,
-    "image_file": "assets/images/dugong.jpg"
+    "image_file": "assets/images/dugong.jpg",
+    "origin_mya": 23,
+    "end_mya": 0,
+    "origin_label": "~23 Ma (Early Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "bat",
@@ -252,7 +316,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Bat",
     "extract": "Bats are winged mammals, the only mammals capable of true and sustained flight. Bats are more agile in flight than most birds, using long, spread-out digits covered with a thin membrane or patagium. The smallest bat, and one of the smallest extant mammals, is Kitti's hog-nosed...",
     "image_ok": true,
-    "image_file": "assets/images/bat.jpg"
+    "image_file": "assets/images/bat.jpg",
+    "origin_mya": 52,
+    "end_mya": 0,
+    "origin_label": "~52 Ma (Early Eocene)",
+    "end_label": "Present"
   },
   {
     "id": "hedgehog",
@@ -267,7 +335,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Hedgehog",
     "extract": "A  hedgehog  is a spiny mammal of the subfamily Erinaceinae, in the eulipotyphlan family Erinaceidae. There are 17 species of hedgehog in five genera found throughout parts of Europe, Asia, and Africa, and in New Zealand by introduction. There are no hedgehogs native to...",
     "image_ok": true,
-    "image_file": "assets/images/hedgehog.jpg"
+    "image_file": "assets/images/hedgehog.jpg",
+    "origin_mya": 15,
+    "end_mya": 0,
+    "origin_label": "~15 Ma (Middle Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "shrew",
@@ -282,7 +354,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Shrew",
     "extract": "Shrews are small mole-like mammals classified in the order Eulipotyphla. True shrews are not to be confused with treeshrews, otter shrews, elephant shrews, West Indies shrews, or marsupial shrews and shrew opossums, which belong to different families or",
     "image_ok": true,
-    "image_file": "assets/images/shrew.jpg"
+    "image_file": "assets/images/shrew.jpg",
+    "origin_mya": 38,
+    "end_mya": 0,
+    "origin_label": "~38 Ma (Late Eocene)",
+    "end_label": "Present"
   },
   {
     "id": "mole",
@@ -297,7 +373,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Mole_(animal)",
     "extract": "Moles are small, subterranean mammals. They have cylindrical bodies, velvety fur, very small, inconspicuous eyes and ears, reduced hindlimbs, and short, powerful forelimbs with large paws adapted for",
     "image_ok": true,
-    "image_file": "assets/images/mole.jpg"
+    "image_file": "assets/images/mole.jpg",
+    "origin_mya": 34,
+    "end_mya": 0,
+    "origin_label": "~34 Ma (Early Oligocene)",
+    "end_label": "Present"
   },
   {
     "id": "ring_tailed_lemur",
@@ -312,7 +392,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Ring-tailed_lemur",
     "extract": "The ring-tailed lemur is a medium- to larger-sized strepsirrhine (wet-nosed) primate and the most internationally recognized lemur species, owing to its long, black-and-white, ringed tail. It belongs to Lemuridae, one of five lemur families, and is the only member of the Lemur...",
     "image_ok": true,
-    "image_file": "assets/images/ring_tailed_lemur.jpg"
+    "image_file": "assets/images/ring_tailed_lemur.jpg",
+    "origin_mya": 10,
+    "end_mya": 0,
+    "origin_label": "~10 Ma (Late Miocene, Lemuridae)",
+    "end_label": "Present"
   },
   {
     "id": "golden_lion_tamarin",
@@ -327,7 +411,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Golden_lion_tamarin",
     "extract": "The golden lion tamarin, less commonly known as the golden lion marmoset, is a small New World monkey of the family Callitrichidae. Endemic to the Atlantic coastal forests of Brazil, the golden lion tamarin is an endangered species. Its geographic range is entirely within the...",
     "image_ok": true,
-    "image_file": "assets/images/golden_lion_tamarin.jpg"
+    "image_file": "assets/images/golden_lion_tamarin.jpg",
+    "origin_mya": 15,
+    "end_mya": 0,
+    "origin_label": "~15 Ma (Middle Miocene, Callitrichidae)",
+    "end_label": "Present"
   },
   {
     "id": "chimpanzee",
@@ -342,7 +430,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Chimpanzee",
     "extract": "The chimpanzee, commonly abbreviated to chimp, is a medium-sized great ape species found in the forests and savannas of equatorial Africa. It has four confirmed subspecies and a fifth proposed one. The chimpanzee shares the genus Pan with the bonobo. Evidence from fossils and...",
     "image_ok": true,
-    "image_file": "assets/images/chimpanzee.jpg"
+    "image_file": "assets/images/chimpanzee.jpg",
+    "origin_mya": 6,
+    "end_mya": 0,
+    "origin_label": "~6 Ma (Late Miocene, Pan split)",
+    "end_label": "Present"
   },
   {
     "id": "human",
@@ -357,7 +449,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Human",
     "extract": "Humans are the most abundant and widespread species of primates, characterized by bipedalism, minimal body hair, and large, complex brains enabling the development of advanced technology, culture, and language. Humans are highly social beings and tend to live in complex social...",
     "image_ok": true,
-    "image_file": "assets/images/human.jpg"
+    "image_file": "assets/images/human.jpg",
+    "origin_mya": 0.3,
+    "end_mya": 0,
+    "origin_label": "~300 ka (Middle Pleistocene)",
+    "end_label": "Present"
   },
   {
     "id": "tree_shrew",
@@ -372,7 +468,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Treeshrew",
     "extract": "The treeshrews are small mammals native to the tropical forests of South and Southeast Asia. They make up the entire order Scandentia, which split into two families: the Tupaiidae, and the",
     "image_ok": true,
-    "image_file": "assets/images/tree_shrew.jpg"
+    "image_file": "assets/images/tree_shrew.jpg",
+    "origin_mya": 34,
+    "end_mya": 0,
+    "origin_label": "~34 Ma (Oligocene)",
+    "end_label": "Present"
   },
   {
     "id": "varying_hare",
@@ -387,7 +487,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Snowshoe_hare",
     "extract": "The snowshoe hare, also called the varying hare or snowshoe rabbit, is a species of hare found in North America. The \"snowshoe\" moniker refers to the hare's large hind feet, which prevent it from sinking into soft snow, much like",
     "image_ok": true,
-    "image_file": "assets/images/varying_hare.jpg"
+    "image_file": "assets/images/varying_hare.jpg",
+    "origin_mya": 2.5,
+    "end_mya": 0,
+    "origin_label": "~2.5 Ma (Pleistocene, Lepus)",
+    "end_label": "Present"
   },
   {
     "id": "rat",
@@ -402,7 +506,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Rat",
     "extract": "Rats are various medium-sized, long-tailed rodents. Species of rats are found throughout the order Rodentia, with the genus Rattus containing the most familiar rats. Other rat genera include Neotoma, Bandicota and Dipodomys. Among the best-known rats are the black rat and brown...",
     "image_ok": true,
-    "image_file": "assets/images/rat.jpg"
+    "image_file": "assets/images/rat.jpg",
+    "origin_mya": 2.6,
+    "end_mya": 0,
+    "origin_label": "~2.6 Ma (Pliocene–Pleistocene, Rattus)",
+    "end_label": "Present"
   },
   {
     "id": "koala",
@@ -417,7 +525,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Koala",
     "extract": "The koala, sometimes inaccurately called the koala bear, is an arboreal herbivorous marsupial native to Australia. It is the only extant representative of the family Phascolarctidae. Its closest living relatives are the wombats. The koala is found in coastal areas of the...",
     "image_ok": true,
-    "image_file": "assets/images/koala.jpg"
+    "image_file": "assets/images/koala.jpg",
+    "origin_mya": 25,
+    "end_mya": 0,
+    "origin_label": "~25 Ma (Late Oligocene)",
+    "end_label": "Present"
   },
   {
     "id": "kangaroo",
@@ -432,7 +544,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Kangaroo",
     "extract": "Kangaroos are marsupials from the subfamily Macropodinae. In common use, the term is used to describe the largest species from this family, the red kangaroo, as well as the antilopine kangaroo, eastern grey kangaroo, and western grey kangaroo. Kangaroos are indigenous to...",
     "image_ok": true,
-    "image_file": "assets/images/kangaroo.jpg"
+    "image_file": "assets/images/kangaroo.jpg",
+    "origin_mya": 12,
+    "end_mya": 0,
+    "origin_label": "~12 Ma (Middle Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "platypus",
@@ -447,7 +563,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Platypus",
     "extract": "The platypus, sometimes referred to as the duck-billed platypus, is a semiaquatic, egg-laying mammal endemic to eastern Australia, including Tasmania. The platypus is the sole living representative of the family Ornithorhynchidae and genus Ornithorhynchus, though a number of...",
     "image_ok": true,
-    "image_file": "assets/images/platypus.jpg"
+    "image_file": "assets/images/platypus.jpg",
+    "origin_mya": 110,
+    "end_mya": 0,
+    "origin_label": "~110 Ma (Early Cretaceous, Monotremes)",
+    "end_label": "Present"
   },
   {
     "id": "bearded_vulture",
@@ -462,7 +582,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Bearded_vulture",
     "extract": "The bearded vulture, also known as the lammergeier and ossifrage, is a very large bird of prey in the monotypic genus Gypaetus. The bearded vulture is the only known vertebrate whose diet consists of 70–90%",
     "image_ok": true,
-    "image_file": "assets/images/bearded_vulture.jpg"
+    "image_file": "assets/images/bearded_vulture.jpg",
+    "origin_mya": 5,
+    "end_mya": 0,
+    "origin_label": "~5 Ma (Pliocene)",
+    "end_label": "Present"
   },
   {
     "id": "lesser_flamingo",
@@ -477,7 +601,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lesser_flamingo",
     "extract": "The lesser flamingo is a species of flamingo occurring in sub-Saharan Africa and western India. Birds are occasionally reported from farther north, but these are generally considered",
     "image_ok": true,
-    "image_file": "assets/images/lesser_flamingo.jpg"
+    "image_file": "assets/images/lesser_flamingo.jpg",
+    "origin_mya": 30,
+    "end_mya": 0,
+    "origin_label": "~30 Ma (Oligocene, Flamingos)",
+    "end_label": "Present"
   },
   {
     "id": "ostrich",
@@ -492,7 +620,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Common_ostrich",
     "extract": "The common ostrich, or simply ostrich, is a species of flightless bird native to certain areas of Africa and is the largest living species of bird. The common ostrich is one of two extant species of ostriches, the only living members of the genus Struthio in the ratite group of...",
     "image_ok": true,
-    "image_file": "assets/images/ostrich.jpg"
+    "image_file": "assets/images/ostrich.jpg",
+    "origin_mya": 20,
+    "end_mya": 0,
+    "origin_label": "~20 Ma (Early Miocene, Struthio)",
+    "end_label": "Present"
   },
   {
     "id": "shoveler_duck",
@@ -507,7 +639,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Northern_shoveler",
     "extract": "The northern shoveler, often known simply as the shoveler where other related species do not occur, is a common and widespread duck. It breeds in northern areas of Europe and throughout the Palearctic and across most of North America, and winters in southern Europe, the Indian...",
     "image_ok": true,
-    "image_file": "assets/images/shoveler_duck.jpg"
+    "image_file": "assets/images/shoveler_duck.jpg",
+    "origin_mya": 5,
+    "end_mya": 0,
+    "origin_label": "~5 Ma (Pliocene, Anatidae)",
+    "end_label": "Present"
   },
   {
     "id": "toucan",
@@ -522,7 +658,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Toucan",
     "extract": "Toucans are Neotropical birds in the family Ramphastidae. They are brightly marked and have large, often colorful bills. The family includes five genera and over 40 different species. Their closest relatives are the",
     "image_ok": true,
-    "image_file": "assets/images/toucan.jpg"
+    "image_file": "assets/images/toucan.jpg",
+    "origin_mya": 20,
+    "end_mya": 0,
+    "origin_label": "~20 Ma (Early Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "king_penguin",
@@ -537,7 +677,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/King_penguin",
     "extract": "The king penguin is the second largest species of penguin, smaller than but somewhat similar in appearance to the emperor",
     "image_ok": true,
-    "image_file": "assets/images/king_penguin.jpg"
+    "image_file": "assets/images/king_penguin.jpg",
+    "origin_mya": 60,
+    "end_mya": 0,
+    "origin_label": "~60 Ma (Paleocene, Penguins)",
+    "end_label": "Present"
   },
   {
     "id": "sinornis",
@@ -552,7 +696,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sinornis",
     "extract": "Sinornis is a genus of enantiornithean birds from the Lower Cretaceous Jiufotang Formation of the People's Republic of",
     "image_ok": true,
-    "image_file": "assets/images/sinornis.jpg"
+    "image_file": "assets/images/sinornis.jpg",
+    "origin_mya": 125,
+    "end_mya": 120,
+    "origin_label": "~125 Ma (Early Cretaceous)",
+    "end_label": "~120 Ma (Early Cretaceous)"
   },
   {
     "id": "iguana",
@@ -567,7 +715,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Iguana",
     "extract": "Iguana is a genus of herbivorous lizards that are native to tropical areas of Mexico, Central America, South America, and the Caribbean. The genus was first described by Austrian naturalist J.N. Laurenti in 1768. Two species are placed in the genus: The green iguana, which is...",
     "image_ok": true,
-    "image_file": "assets/images/iguana.jpg"
+    "image_file": "assets/images/iguana.jpg",
+    "origin_mya": 35,
+    "end_mya": 0,
+    "origin_label": "~35 Ma (Late Eocene)",
+    "end_label": "Present"
   },
   {
     "id": "eastern_coral_snake",
@@ -582,7 +734,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Micrurus_fulvius",
     "extract": "Micrurus fulvius, commonly known as the eastern coral snake, common coral snake, American cobra, and more, is a species of highly venomous coral snake in the family Elapidae. The species is endemic to the southeastern United States. The family also contains the cobras and sea...",
     "image_ok": true,
-    "image_file": "assets/images/eastern_coral_snake.jpg"
+    "image_file": "assets/images/eastern_coral_snake.jpg",
+    "origin_mya": 25,
+    "end_mya": 0,
+    "origin_label": "~25 Ma (Oligocene, Elapidae)",
+    "end_label": "Present"
   },
   {
     "id": "tyrannosaurus",
@@ -597,7 +753,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Tyrannosaurus",
     "extract": "Tyrannosaurus is a genus of large theropod dinosaur. The type species Tyrannosaurus rex, often shortened to T. rex or colloquially T-Rex, is one of the best represented theropods. It lived throughout what is now western North America, on what was then an island continent known...",
     "image_ok": true,
-    "image_file": "assets/images/tyrannosaurus.jpg"
+    "image_file": "assets/images/tyrannosaurus.jpg",
+    "origin_mya": 68,
+    "end_mya": 66,
+    "origin_label": "~68 Ma (Late Cretaceous)",
+    "end_label": "~66 Ma (End-Cretaceous)"
   },
   {
     "id": "tuatara",
@@ -612,7 +772,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Tuatara",
     "extract": "The tuatara is a species of reptile endemic to New Zealand. Despite its close resemblance to lizards, it is the only extant member of a distinct lineage, the previously highly diverse order Rhynchocephalia. The name tuatara is derived from the Māori language and means \"peaks on...",
     "image_ok": true,
-    "image_file": "assets/images/tuatara.jpg"
+    "image_file": "assets/images/tuatara.jpg",
+    "origin_mya": 240,
+    "end_mya": 0,
+    "origin_label": "~240 Ma (Middle Triassic, Rhynchocephalia)",
+    "end_label": "Present"
   },
   {
     "id": "mugger_crocodile",
@@ -627,7 +791,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Mugger_crocodile",
     "extract": "The mugger crocodile is a medium-sized broad-snouted crocodile, also known as mugger and marsh crocodile. It is native to freshwater habitats from south-eastern Iran to the Indian subcontinent, where it inhabits marshes, lakes, rivers and artificial ponds. It rarely reaches a...",
     "image_ok": true,
-    "image_file": "assets/images/mugger_crocodile.jpg"
+    "image_file": "assets/images/mugger_crocodile.jpg",
+    "origin_mya": 5,
+    "end_mya": 0,
+    "origin_label": "~5 Ma (Pliocene, Crocodylus)",
+    "end_label": "Present"
   },
   {
     "id": "wuerhosaurus",
@@ -642,7 +810,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Wuerhosaurus",
     "extract": "Wuerhosaurus is an extinct genus of stegosaurine stegosaur dinosaurs from the Early Cretaceous of China. The genus contains two species, Wuerhosaurus homheni, the type species named in 1973, and Wuerhosaurus ordosensis, named in 1993. It is one of the youngest known stegosaurs...",
     "image_ok": true,
-    "image_file": "assets/images/wuerhosaurus.jpg"
+    "image_file": "assets/images/wuerhosaurus.jpg",
+    "origin_mya": 135,
+    "end_mya": 112,
+    "origin_label": "~135 Ma (Early Cretaceous)",
+    "end_label": "~112 Ma (Early Cretaceous)"
   },
   {
     "id": "camarasaurus",
@@ -657,7 +829,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Camarasaurus",
     "extract": "Camarasaurus is a genus of sauropod dinosaur that lived during the Late Jurassic in North America. Over 530 specimens have been found in rocks of the Morrison Formation in the western United States, including several nearly complete skeletons. It is the most common dinosaur in...",
     "image_ok": true,
-    "image_file": "assets/images/camarasaurus.jpg"
+    "image_file": "assets/images/camarasaurus.jpg",
+    "origin_mya": 155,
+    "end_mya": 145,
+    "origin_label": "~155 Ma (Late Jurassic)",
+    "end_label": "~145 Ma (Late Jurassic)"
   },
   {
     "id": "star_tortoise",
@@ -672,7 +848,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Indian_star_tortoise",
     "extract": "The Indian star tortoise is a threatened tortoise species native to India, Pakistan and Sri Lanka where it inhabits dry areas and scrub forest. It has been listed as Vulnerable on the IUCN Red List since 2016, as the population is thought to comprise more than 10,000...",
     "image_ok": true,
-    "image_file": "assets/images/star_tortoise.jpg"
+    "image_file": "assets/images/star_tortoise.jpg",
+    "origin_mya": 55,
+    "end_mya": 0,
+    "origin_label": "~55 Ma (Early Eocene, Testudinidae)",
+    "end_label": "Present"
   },
   {
     "id": "apodan",
@@ -687,7 +867,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Caecilian",
     "extract": "Caecilians are a group of limbless, worm-shaped or snake-shaped amphibians, with either small eyes or no eyes, comprising the order Gymnophiona. They mostly live hidden in soil or in streambeds, making them some of the least familiar amphibians. Modern caecilians live in the...",
     "image_ok": true,
-    "image_file": "assets/images/apodan.jpg"
+    "image_file": "assets/images/apodan.jpg",
+    "origin_mya": 220,
+    "end_mya": 0,
+    "origin_label": "~220 Ma (Late Triassic, Caecilians)",
+    "end_label": "Present"
   },
   {
     "id": "newt",
@@ -702,7 +886,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Newt",
     "extract": "A newt is a salamander in the subfamily Pleurodelinae. The terrestrial juvenile phase is called an eft. Unlike other members of the family Salamandridae, newts are semiaquatic, alternating between aquatic and terrestrial habitats. Not all aquatic salamanders are considered...",
     "image_ok": true,
-    "image_file": "assets/images/newt.jpg"
+    "image_file": "assets/images/newt.jpg",
+    "origin_mya": 65,
+    "end_mya": 0,
+    "origin_label": "~65 Ma (Paleocene, Salamandridae)",
+    "end_label": "Present"
   },
   {
     "id": "arrow_poison_frog",
@@ -717,7 +905,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Poison_dart_frog",
     "extract": "The poison dart frog is the common name of a group of frogs in the family Dendrobatinae which are native to tropical Central and South America. These species are diurnal and often have brightly colored bodies. This bright coloration is correlated with the toxicity of the...",
     "image_ok": true,
-    "image_file": "assets/images/arrow_poison_frog.jpg"
+    "image_file": "assets/images/arrow_poison_frog.jpg",
+    "origin_mya": 40,
+    "end_mya": 0,
+    "origin_label": "~40 Ma (Eocene, Dendrobatidae)",
+    "end_label": "Present"
   },
   {
     "id": "tiktaalik",
@@ -732,7 +924,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Tiktaalik",
     "extract": "Tiktaalik is a monospecific genus of extinct sarcopterygian from the late Devonian Period, about 375 Mya, having many features similar to those of tetrapods. Tiktaalik is estimated to have had a total length of 1.25–2.75 metres (4.1–9.0 ft) on the basis of various",
     "image_ok": true,
-    "image_file": "assets/images/tiktaalik.jpg"
+    "image_file": "assets/images/tiktaalik.jpg",
+    "origin_mya": 375,
+    "end_mya": 375,
+    "origin_label": "~375 Ma (Late Devonian)",
+    "end_label": "~375 Ma (Late Devonian)"
   },
   {
     "id": "acanthostega",
@@ -747,7 +943,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Acanthostega",
     "extract": "Acanthostega, from Ancient Greek ἄκανθα (ákantha), meaning \"spine\", and στέγη (stégē), meaning \"roof\", is an extinct genus of stem-tetrapod, among the first vertebrate animals to have recognizable limbs. It appeared in the late Devonian period about 365 million years ago, and...",
     "image_ok": true,
-    "image_file": "assets/images/acanthostega.jpg"
+    "image_file": "assets/images/acanthostega.jpg",
+    "origin_mya": 365,
+    "end_mya": 365,
+    "origin_label": "~365 Ma (Late Devonian)",
+    "end_label": "~365 Ma (Late Devonian)"
   },
   {
     "id": "eusthenopteron",
@@ -762,7 +962,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Eusthenopteron",
     "extract": "Eusthenopteron is an extinct genus of prehistoric marine lobe-finned fish known from several species that lived during the Late Devonian period, about 385 million years ago. It has attained an iconic status from its close relationship to tetrapods. Early depictions of animals of...",
     "image_ok": true,
-    "image_file": "assets/images/eusthenopteron.jpg"
+    "image_file": "assets/images/eusthenopteron.jpg",
+    "origin_mya": 385,
+    "end_mya": 375,
+    "origin_label": "~385 Ma (Late Devonian)",
+    "end_label": "~375 Ma (Late Devonian)"
   },
   {
     "id": "lungfish",
@@ -777,7 +981,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lungfish",
     "extract": "Lungfish, also known as dipnoans, are freshwater vertebrates belonging to the class Dipnoi. Lungfish are best known for their innovative respiratory system, including the ability to breathe air, and derived structures within Sarcopterygii, including the presence of lobed fins...",
     "image_ok": true,
-    "image_file": "assets/images/lungfish.jpg"
+    "image_file": "assets/images/lungfish.jpg",
+    "origin_mya": 410,
+    "end_mya": 0,
+    "origin_label": "~410 Ma (Early Devonian)",
+    "end_label": "Present"
   },
   {
     "id": "coelacanth",
@@ -792,7 +1000,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Coelacanth",
     "extract": "Coelacanths are an ancient group of lobe-finned fish (Sarcopterygii) in the class Actinistia. As sarcopterygians, they are more closely related to lungfish and tetrapods than to ray-finned fish. There is only a single living genus, Latimeria, with two described",
     "image_ok": true,
-    "image_file": "assets/images/coelacanth.jpg"
+    "image_file": "assets/images/coelacanth.jpg",
+    "origin_mya": 410,
+    "end_mya": 0,
+    "origin_label": "~410 Ma (Early Devonian)",
+    "end_label": "Present"
   },
   {
     "id": "rainbow_trout",
@@ -807,7 +1019,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Rainbow_trout",
     "extract": "The rainbow trout is a species of trout native to cold-water tributaries of the Pacific Ocean in North America and Asia. The steelhead is an anadromous (sea-run) form of the coastal rainbow trout (O. m. irideus) or Columbia River redband trout (O. m. gairdneri) that usually...",
     "image_ok": true,
-    "image_file": "assets/images/rainbow_trout.jpg"
+    "image_file": "assets/images/rainbow_trout.jpg",
+    "origin_mya": 15,
+    "end_mya": 0,
+    "origin_label": "~15 Ma (Miocene, Oncorhynchus)",
+    "end_label": "Present"
   },
   {
     "id": "clownfish",
@@ -822,7 +1038,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Clownfish",
     "extract": "Clownfish or anemonefishes are saltwater fish found in the warm and tropical waters of the Indo-Pacific. They mainly inhabit coral reefs and have a distinctive colouration typically consisting of white vertical bars on a red, orange, yellow, brown or black background. Clownfish...",
     "image_ok": true,
-    "image_file": "assets/images/clownfish.jpg"
+    "image_file": "assets/images/clownfish.jpg",
+    "origin_mya": 12,
+    "end_mya": 0,
+    "origin_label": "~12 Ma (Middle Miocene)",
+    "end_label": "Present"
   },
   {
     "id": "paddlefish",
@@ -837,7 +1057,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Paddlefish",
     "extract": "Paddlefish are members of the ray-finned fish family Polyodontidae, which belong to the basal order Acipenseriformes, one of two living groups within this order alongside sturgeons (Acipenseridae). Their most distinctive feature is an elongated rostrum that enhances...",
     "image_ok": true,
-    "image_file": "assets/images/paddlefish.jpg"
+    "image_file": "assets/images/paddlefish.jpg",
+    "origin_mya": 125,
+    "end_mya": 0,
+    "origin_label": "~125 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "sturgeon",
@@ -852,7 +1076,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sturgeon",
     "extract": "Sturgeon are the 27 species of fish belonging to the family Acipenseridae. The earliest sturgeon fossils date to the Late Cretaceous, and are descended from other, earlier acipenseriform fish, which date back to the Early Jurassic period, some 174 to 201 million years ago. They...",
     "image_ok": true,
-    "image_file": "assets/images/sturgeon.jpg"
+    "image_file": "assets/images/sturgeon.jpg",
+    "origin_mya": 200,
+    "end_mya": 0,
+    "origin_label": "~200 Ma (Early Jurassic)",
+    "end_label": "Present"
   },
   {
     "id": "skate",
@@ -867,7 +1095,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Skate_(fish)",
     "extract": "Skates are cartilaginous fish belonging to the family Rajidae in the superorder Batoidea of rays. More than 150 species have been described, in 17 genera. Softnose skates and pygmy skates were previously treated as subfamilies of Rajidae, but are now considered as distinct...",
     "image_ok": true,
-    "image_file": "assets/images/skate.jpg"
+    "image_file": "assets/images/skate.jpg",
+    "origin_mya": 150,
+    "end_mya": 0,
+    "origin_label": "~150 Ma (Late Jurassic)",
+    "end_label": "Present"
   },
   {
     "id": "whitetip_shark",
@@ -882,7 +1114,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Oceanic_whitetip_shark",
     "extract": "The oceanic whitetip shark is a large requiem shark inhabiting the pelagic zone of tropical and warm temperate seas. It has a stocky body and iconic elongated rounded fins, with white tips. The species is typically solitary, though they may gather in large numbers at food...",
     "image_ok": true,
-    "image_file": "assets/images/whitetip_shark.jpg"
+    "image_file": "assets/images/whitetip_shark.jpg",
+    "origin_mya": 16,
+    "end_mya": 0,
+    "origin_label": "~16 Ma (Miocene, Carcharhinus)",
+    "end_label": "Present"
   },
   {
     "id": "dunkleosteus",
@@ -897,7 +1133,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Dunkleosteus",
     "extract": "Dunkleosteus is an extinct genus of large arthrodire (\"jointed-neck\") fish that existed during the Late Devonian period, about 382–358 million years ago. It was a pelagic fish inhabiting open waters, and one of the first vertebrate apex predators of any ecosystem. Fossils of...",
     "image_ok": true,
-    "image_file": "assets/images/dunkleosteus.jpg"
+    "image_file": "assets/images/dunkleosteus.jpg",
+    "origin_mya": 382,
+    "end_mya": 358,
+    "origin_label": "~382 Ma (Late Devonian)",
+    "end_label": "~358 Ma (End-Devonian)"
   },
   {
     "id": "pteraspis",
@@ -912,7 +1152,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Pteraspis",
     "extract": "Pteraspis is an extinct genus of pteraspidid heterostracan jawless fish. It existed from the Lochkovian to Eifelian epochs of the Devonian period in areas that are now the Americas and",
     "image_ok": true,
-    "image_file": "assets/images/pteraspis.jpg"
+    "image_file": "assets/images/pteraspis.jpg",
+    "origin_mya": 419,
+    "end_mya": 407,
+    "origin_label": "~419 Ma (Early Devonian)",
+    "end_label": "~407 Ma (Early Devonian)"
   },
   {
     "id": "cephalaspis",
@@ -927,7 +1171,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Cephalaspis",
     "extract": "Cephalaspis is an extinct genus of jawless fish. It is the most famous genus of the Osteostraci, an extinct class of Palaeozoic armoured jawless fish (\"ostracoderms\"). The type species of the genus, C. lyelli was described from the Early Devonian (Lochkovian)-aged Old Red...",
     "image_ok": true,
-    "image_file": "assets/images/cephalaspis.jpg"
+    "image_file": "assets/images/cephalaspis.jpg",
+    "origin_mya": 415,
+    "end_mya": 398,
+    "origin_label": "~415 Ma (Early Devonian)",
+    "end_label": "~398 Ma (Early Devonian)"
   },
   {
     "id": "lamprey",
@@ -942,7 +1190,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lamprey",
     "extract": "Lampreys are a group of jawless fish composing the order Petromyzontiformes, sole order in the class Petromyzontida. The adult lamprey is characterized by a toothed, funnel-like, sucking mouth. The common name \"lamprey\" is probably derived from Latin lampetra, which may mean...",
     "image_ok": true,
-    "image_file": "assets/images/lamprey.jpg"
+    "image_file": "assets/images/lamprey.jpg",
+    "origin_mya": 360,
+    "end_mya": 0,
+    "origin_label": "~360 Ma (Late Devonian)",
+    "end_label": "Present"
   },
   {
     "id": "lancelet",
@@ -957,7 +1209,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lancelet",
     "extract": "Lancelets, also known as amphioxi are somewhat fish-like filter-feeding animals belonging to the subphylum Cephalochordata within the phylum Chordata. All living lancelets belong to the class Leptocardii, and family",
     "image_ok": true,
-    "image_file": "assets/images/lancelet.jpg"
+    "image_file": "assets/images/lancelet.jpg",
+    "origin_mya": 525,
+    "end_mya": 0,
+    "origin_label": "~525 Ma (Early Cambrian)",
+    "end_label": "Present"
   },
   {
     "id": "larvacean",
@@ -972,7 +1228,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Larvacean",
     "extract": "Larvaceans, copelates or appendicularians, class Appendicularia, are solitary, free-swimming tunicates found throughout the world's oceans. While larvaceans are filter feeders like most other tunicates, they keep their tadpole-like shape as adults, with the notochord running...",
     "image_ok": true,
-    "image_file": "assets/images/larvacean.jpg"
+    "image_file": "assets/images/larvacean.jpg",
+    "origin_mya": 505,
+    "end_mya": 0,
+    "origin_label": "~505 Ma (Middle Cambrian, Tunicates)",
+    "end_label": "Present"
   },
   {
     "id": "sea_squirt",
@@ -987,7 +1247,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Ascidiacea",
     "extract": "Ascidiacea, commonly known as the ascidians or sea squirts, is a paraphyletic class in the subphylum Tunicata of sac-like marine invertebrate filter feeders. Ascidians are characterized by a tough outer test or \"tunic\" made of the polysaccharide",
     "image_ok": true,
-    "image_file": "assets/images/sea_squirt.jpg"
+    "image_file": "assets/images/sea_squirt.jpg",
+    "origin_mya": 518,
+    "end_mya": 0,
+    "origin_label": "~518 Ma (Early Cambrian, Tunicates)",
+    "end_label": "Present"
   },
   {
     "id": "sea_urchin",
@@ -1002,7 +1266,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sea_urchin",
     "extract": "Sea urchins or urchins are the class Echinoidea within the echinoderms. Approximately 950 species live on the seabed, inhabiting all oceans and depths from the intertidal zone to the deep sea. They typically have a globular body covered by spiny protective tests, typically from...",
     "image_ok": true,
-    "image_file": "assets/images/sea_urchin.jpg"
+    "image_file": "assets/images/sea_urchin.jpg",
+    "origin_mya": 450,
+    "end_mya": 0,
+    "origin_label": "~450 Ma (Late Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "sea_cucumber",
@@ -1017,7 +1285,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sea_cucumber",
     "extract": "Sea cucumbers are echinoderms from the class Holothuroidea. They are benthic marine animals found on the sea floor worldwide, and the number of known holothuroid species worldwide is about 1,786, with the greatest number being in the Asia–Pacific region. Sea cucumbers serve a...",
     "image_ok": true,
-    "image_file": "assets/images/sea_cucumber.jpg"
+    "image_file": "assets/images/sea_cucumber.jpg",
+    "origin_mya": 450,
+    "end_mya": 0,
+    "origin_label": "~450 Ma (Late Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "brittlestar",
@@ -1032,7 +1304,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Brittle_star",
     "extract": "Brittle stars, serpent stars, or ophiuroids are star-shaped echinoderms in the taxonomic class",
     "image_ok": true,
-    "image_file": "assets/images/brittlestar.jpg"
+    "image_file": "assets/images/brittlestar.jpg",
+    "origin_mya": 480,
+    "end_mya": 0,
+    "origin_label": "~480 Ma (Early Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "crinoid",
@@ -1047,7 +1323,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Crinoid",
     "extract": "Crinoids are marine invertebrates that make up the class Crinoidea. Crinoids that remain attached to the sea floor by a stalk in their adult form are commonly called sea lilies, while the unstalked forms, called feather stars or comatulids, are members of the largest crinoid...",
     "image_ok": true,
-    "image_file": "assets/images/crinoid.jpg"
+    "image_file": "assets/images/crinoid.jpg",
+    "origin_mya": 485,
+    "end_mya": 0,
+    "origin_label": "~485 Ma (Early Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "starfish",
@@ -1062,7 +1342,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Starfish",
     "extract": "Starfish or sea stars are a class of echinoderms generally shaped like a star polygon. Starfish are also known as asteroids because they form the taxonomic class Asteroidea. About 1,900 species of starfish live on the seabed, and are found in all the world's oceans, from warm,...",
     "image_ok": true,
-    "image_file": "assets/images/starfish.jpg"
+    "image_file": "assets/images/starfish.jpg",
+    "origin_mya": 480,
+    "end_mya": 0,
+    "origin_label": "~480 Ma (Early Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "fly",
@@ -1077,7 +1361,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Fly",
     "extract": "A fly is an insect of the order Diptera, named for the single pair of wings. The hindwings have evolved into halteres, organs that sense rotation, giving flies precise control of their flight. Diptera is a large order containing more than 150,000 species, including horse-flies,...",
     "image_ok": true,
-    "image_file": "assets/images/fly.jpg"
+    "image_file": "assets/images/fly.jpg",
+    "origin_mya": 240,
+    "end_mya": 0,
+    "origin_label": "~240 Ma (Middle Triassic, Diptera)",
+    "end_label": "Present"
   },
   {
     "id": "cricket",
@@ -1092,7 +1380,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Cricket_(insect)",
     "extract": "Crickets are orthopteran insects which are related to bush crickets and, more distantly, to grasshoppers. In older literature, such as Imms, \"crickets\" were placed at the family level, but contemporary authorities including Otte now place them in the superfamily Grylloidea. The...",
     "image_ok": true,
-    "image_file": "assets/images/cricket.jpg"
+    "image_file": "assets/images/cricket.jpg",
+    "origin_mya": 250,
+    "end_mya": 0,
+    "origin_label": "~250 Ma (Early Triassic)",
+    "end_label": "Present"
   },
   {
     "id": "cockroach",
@@ -1107,7 +1399,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Cockroach",
     "extract": "Cockroaches are insects belonging to the order Blattodea (Blattaria). About 30 cockroach species out of 4,600 are associated with human habitats. Some species are well-known",
     "image_ok": true,
-    "image_file": "assets/images/cockroach.jpg"
+    "image_file": "assets/images/cockroach.jpg",
+    "origin_mya": 320,
+    "end_mya": 0,
+    "origin_label": "~320 Ma (Carboniferous, Blattodea)",
+    "end_label": "Present"
   },
   {
     "id": "butterfly",
@@ -1122,7 +1418,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Butterfly",
     "extract": "Butterflies are winged insects from the lepidopteran superfamily Papilionoidea, characterised by large, often brightly coloured wings that often fold together when at rest, and a conspicuous, fluttering flight. The oldest butterfly fossils have been dated to the Paleocene, about...",
     "image_ok": true,
-    "image_file": "assets/images/butterfly.jpg"
+    "image_file": "assets/images/butterfly.jpg",
+    "origin_mya": 100,
+    "end_mya": 0,
+    "origin_label": "~100 Ma (Mid-Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "bee",
@@ -1137,7 +1437,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Bee",
     "extract": "Bees are winged insects that form a monophyletic clade Anthophila within the superfamily Apoidea of the order Hymenoptera, with over 20,000 known species in seven recognized families. Some species – including honey bees, bumblebees, and stingless bees – are social insects living...",
     "image_ok": true,
-    "image_file": "assets/images/bee.jpg"
+    "image_file": "assets/images/bee.jpg",
+    "origin_mya": 120,
+    "end_mya": 0,
+    "origin_label": "~120 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "dragonfly",
@@ -1152,7 +1456,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Dragonfly",
     "extract": "A dragonfly is a flying insect belonging to the suborder Anisoptera of the order Odonata. About 3,000 living species of dragonflies are known. Most are tropical, with fewer species in temperate regions. Loss of wetland habitat threatens dragonfly populations around the world....",
     "image_ok": true,
-    "image_file": "assets/images/dragonfly.jpg"
+    "image_file": "assets/images/dragonfly.jpg",
+    "origin_mya": 300,
+    "end_mya": 0,
+    "origin_label": "~300 Ma (Late Carboniferous, Odonata)",
+    "end_label": "Present"
   },
   {
     "id": "ladybird",
@@ -1167,7 +1475,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Coccinellidae",
     "extract": "Coccinellidae is a widespread family of small beetles. They are commonly known as ladybugs in North America and ladybirds in Britain, Australia, New Zealand, and other English speaking territories; \"lady\" refers to Mary, the mother of Jesus. Entomologists use the names ladybird...",
     "image_ok": true,
-    "image_file": "assets/images/ladybird.jpg"
+    "image_file": "assets/images/ladybird.jpg",
+    "origin_mya": 125,
+    "end_mya": 0,
+    "origin_label": "~125 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "ant",
@@ -1182,7 +1494,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Ant",
     "extract": "Ants are eusocial insects of the family Formicidae and, along with the related wasps and bees, belong to the order Hymenoptera. Ants evolved from vespoid wasp ancestors in the Cretaceous period. More than 13,800 of an estimated total of 22,000 species have been described. They...",
     "image_ok": true,
-    "image_file": "assets/images/ant.jpg"
+    "image_file": "assets/images/ant.jpg",
+    "origin_mya": 140,
+    "end_mya": 0,
+    "origin_label": "~140 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "silverfish",
@@ -1197,7 +1513,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Silverfish",
     "extract": "The silverfish is a species of small, primitive, wingless insect in the order Zygentoma. Its common name derives from the insect's silvery light grey colour, combined with the fish-like appearance of its movements. The scientific name indicates that the silverfish's diet...",
     "image_ok": true,
-    "image_file": "assets/images/silverfish.jpg"
+    "image_file": "assets/images/silverfish.jpg",
+    "origin_mya": 400,
+    "end_mya": 0,
+    "origin_label": "~400 Ma (Early Devonian, Zygentoma)",
+    "end_label": "Present"
   },
   {
     "id": "crab",
@@ -1212,7 +1532,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Crab",
     "extract": "Crabs are decapod crustaceans, either the Brachyura or various groups within the closely related Anomura, characterised by having a heavily armoured shell, their tail segments concealed under the body, the ability to run sideways, and the habit of hiding in rocky crevices. They...",
     "image_ok": true,
-    "image_file": "assets/images/crab.jpg"
+    "image_file": "assets/images/crab.jpg",
+    "origin_mya": 200,
+    "end_mya": 0,
+    "origin_label": "~200 Ma (Early Jurassic)",
+    "end_label": "Present"
   },
   {
     "id": "shrimp",
@@ -1227,7 +1551,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Shrimp",
     "extract": "A shrimp is a common name typically used for crustaceans with an elongated body and a primarily swimming mode of locomotion. The name usually refers to decapods belonging to the Caridea or Dendrobranchiata, although some crustaceans outside this order are also referred to as...",
     "image_ok": true,
-    "image_file": "assets/images/shrimp.jpg"
+    "image_file": "assets/images/shrimp.jpg",
+    "origin_mya": 200,
+    "end_mya": 0,
+    "origin_label": "~200 Ma (Early Jurassic)",
+    "end_label": "Present"
   },
   {
     "id": "scorpion",
@@ -1242,7 +1570,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Scorpion",
     "extract": "Scorpions are predatory arachnids with eight legs, a pair of grasping pincers and a narrow, segmented tail, often carried in a characteristic forward curve over the back and always ending with a stinger. The evolutionary history of scorpions goes back to the Silurian Period,...",
     "image_ok": true,
-    "image_file": "assets/images/scorpion.jpg"
+    "image_file": "assets/images/scorpion.jpg",
+    "origin_mya": 435,
+    "end_mya": 0,
+    "origin_label": "~435 Ma (Early Silurian)",
+    "end_label": "Present"
   },
   {
     "id": "spider",
@@ -1257,7 +1589,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Spider",
     "extract": "Spiders are air-breathing arthropods that have eight limbs, chelicerae with fangs generally able to inject venom, and spinnerets that extrude silk. They are the largest order of arachnids and rank seventh in total species diversity among all orders of organisms. Spiders are...",
     "image_ok": true,
-    "image_file": "assets/images/spider.jpg"
+    "image_file": "assets/images/spider.jpg",
+    "origin_mya": 386,
+    "end_mya": 0,
+    "origin_label": "~386 Ma (Middle Devonian)",
+    "end_label": "Present"
   },
   {
     "id": "harvestman",
@@ -1272,7 +1608,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Opiliones",
     "extract": "The Opiliones are an order of arachnids, colloquially known as harvestmen, harvesters, (grand)daddy long legs, or simply longlegs. Over 6,650 species of harvestmen have been discovered worldwide, although the total number of extant species may exceed 10,000. The order Opiliones...",
     "image_ok": true,
-    "image_file": "assets/images/harvestman.jpg"
+    "image_file": "assets/images/harvestman.jpg",
+    "origin_mya": 410,
+    "end_mya": 0,
+    "origin_label": "~410 Ma (Early Devonian)",
+    "end_label": "Present"
   },
   {
     "id": "red_velvet_mite",
@@ -1287,7 +1627,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Trombidiidae",
     "extract": "Trombidiidae, also known as red velvet mites, true velvet mites, or rain bugs, are small arachnids found in plant litter and are known for their bright red",
     "image_ok": true,
-    "image_file": "assets/images/red_velvet_mite.jpg"
+    "image_file": "assets/images/red_velvet_mite.jpg",
+    "origin_mya": 410,
+    "end_mya": 0,
+    "origin_label": "~410 Ma (Early Devonian, Acari)",
+    "end_label": "Present"
   },
   {
     "id": "flat_millipede",
@@ -1302,7 +1646,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Millipede",
     "extract": "Millipedes are a group of arthropods that are characterised by having two pairs of jointed legs on most body segments; they are known scientifically as the class Diplopoda, the name derived from this feature. Each double-legged segment is a result of two single segments fused...",
     "image_ok": true,
-    "image_file": "assets/images/flat_millipede.jpg"
+    "image_file": "assets/images/flat_millipede.jpg",
+    "origin_mya": 428,
+    "end_mya": 0,
+    "origin_label": "~428 Ma (Middle Silurian, Millipedes)",
+    "end_label": "Present"
   },
   {
     "id": "centipede",
@@ -1317,7 +1665,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Centipede",
     "extract": "Centipedes are predatory arthropods belonging to the class Chilopoda of the subphylum Myriapoda, an arthropod group which includes millipedes and other multi-legged animals. Centipedes are elongated segmented (metameric) animals with one pair of legs per body segment. All...",
     "image_ok": true,
-    "image_file": "assets/images/centipede.jpg"
+    "image_file": "assets/images/centipede.jpg",
+    "origin_mya": 418,
+    "end_mya": 0,
+    "origin_label": "~418 Ma (Late Silurian)",
+    "end_label": "Present"
   },
   {
     "id": "trilobite",
@@ -1332,7 +1684,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Trilobite",
     "extract": "Trilobites are extinct marine arthropods that form the class Trilobita. One of the earliest groups of arthropods to appear in the fossil record, trilobites were among the most successful of all early animals, existing in oceans for almost 270 million years, with over 22,000...",
     "image_ok": true,
-    "image_file": "assets/images/trilobite.jpg"
+    "image_file": "assets/images/trilobite.jpg",
+    "origin_mya": 521,
+    "end_mya": 252,
+    "origin_label": "~521 Ma (Early Cambrian)",
+    "end_label": "~252 Ma (End-Permian)"
   },
   {
     "id": "velvetworm",
@@ -1347,7 +1703,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Onychophora",
     "extract": "Onychophora, commonly known as velvet worms, is a phylum of long, soft-bodied, many-legged animals. In appearance, they have variously been compared to worms with legs, caterpillars, and slugs. All living onychophorans prey upon other invertebrates, which they catch by ejecting...",
     "image_ok": true,
-    "image_file": "assets/images/velvetworm.jpg"
+    "image_file": "assets/images/velvetworm.jpg",
+    "origin_mya": 520,
+    "end_mya": 0,
+    "origin_label": "~520 Ma (Early Cambrian)",
+    "end_label": "Present"
   },
   {
     "id": "nematode",
@@ -1362,7 +1722,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Nematode",
     "extract": "The nematodes, roundworms or eelworms constitute the phylum Nematoda. Species in the phylum inhabit a broad range of environments. Most species are free-living, feeding on microorganisms, but many are parasitic. Parasitic worms (helminths) are the cause of soil-transmitted...",
     "image_ok": true,
-    "image_file": "assets/images/nematode.jpg"
+    "image_file": "assets/images/nematode.jpg",
+    "origin_mya": 400,
+    "end_mya": 0,
+    "origin_label": "~400 Ma (Early Devonian, fossil record)",
+    "end_label": "Present"
   },
   {
     "id": "priapulid",
@@ -1377,7 +1741,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Priapulida",
     "extract": "Priapulida, sometimes referred to as penis worms, is a phylum of unsegmented marine worms. The name of the phylum relates to Priapus, Greek god of fertility, because their general shape and their extensible spiny introvert (eversible) proboscis may resemble the shape of a human...",
     "image_ok": true,
-    "image_file": "assets/images/priapulid.jpg"
+    "image_file": "assets/images/priapulid.jpg",
+    "origin_mya": 535,
+    "end_mya": 0,
+    "origin_label": "~535 Ma (Early Cambrian)",
+    "end_label": "Present"
   },
   {
     "id": "lampshell",
@@ -1392,7 +1760,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lingula_(brachiopod)",
     "extract": "Lingula is a genus of brachiopods within the class Lingulata. Lingula has been historically considered a 'living fossil' with members stretching back to the Cambrian, but those fossils likely represent other genera in the order Lingulida and the genus likely first originated in...",
     "image_ok": true,
-    "image_file": "assets/images/lampshell.jpg"
+    "image_file": "assets/images/lampshell.jpg",
+    "origin_mya": 518,
+    "end_mya": 0,
+    "origin_label": "~518 Ma (Early Cambrian, Lingulida)",
+    "end_label": "Present"
   },
   {
     "id": "ragworm",
@@ -1407,7 +1779,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Nereididae",
     "extract": "Nereididae are a family of polychaete worms. It contains about 500 mostly-marine species grouped into 42 genera. They may be commonly called ragworms or",
     "image_ok": true,
-    "image_file": "assets/images/ragworm.jpg"
+    "image_file": "assets/images/ragworm.jpg",
+    "origin_mya": 505,
+    "end_mya": 0,
+    "origin_label": "~505 Ma (Middle Cambrian, Polychaetes)",
+    "end_label": "Present"
   },
   {
     "id": "gigantoproductus",
@@ -1422,7 +1798,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Brachiopod",
     "extract": "Brachiopods, phylum Brachiopoda, are a phylum of animals that have hard \"valves\" (shells) on the upper and lower surfaces, unlike the left and right arrangement in bivalve molluscs. Brachiopod valves are hinged at the rear end, while the front can be opened for feeding or closed...",
     "image_ok": true,
-    "image_file": "assets/images/gigantoproductus.jpg"
+    "image_file": "assets/images/gigantoproductus.jpg",
+    "origin_mya": 346,
+    "end_mya": 326,
+    "origin_label": "~346 Ma (Early Carboniferous)",
+    "end_label": "~326 Ma (Carboniferous)"
   },
   {
     "id": "earthworm",
@@ -1437,7 +1817,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Earthworm",
     "extract": "An earthworm is a soil-dwelling terrestrial invertebrate that belongs to the phylum Annelida. The term is the common name for the largest members of the class Oligochaeta. In classical systems, they were in the order of Opisthopora since the male pores opened posterior to the...",
     "image_ok": true,
-    "image_file": "assets/images/earthworm.jpg"
+    "image_file": "assets/images/earthworm.jpg",
+    "origin_mya": 200,
+    "end_mya": 0,
+    "origin_label": "~200 Ma (Early Jurassic, Oligochaeta)",
+    "end_label": "Present"
   },
   {
     "id": "peanut_worm",
@@ -1452,7 +1836,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sipuncula",
     "extract": "The Sipuncula or Sipunculida is a class containing about 162 species of marine annelid worms, that have secondarily lost their segmentation. Sipuncula was once considered a phylum of unsegmented worms, but was demoted to a class of Annelida, based on recent molecular",
     "image_ok": true,
-    "image_file": "assets/images/peanut_worm.jpg"
+    "image_file": "assets/images/peanut_worm.jpg",
+    "origin_mya": 520,
+    "end_mya": 0,
+    "origin_label": "~520 Ma (Early Cambrian)",
+    "end_label": "Present"
   },
   {
     "id": "horseshoe_worm",
@@ -1467,7 +1855,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Phoronid",
     "extract": "Phoronids are a small phylum of marine animals that filter-feed with a lophophore, and build upright tubes of chitin to support and protect their soft bodies. They live in most of the oceans and seas, including the Arctic Ocean but excluding the Antarctic Ocean, and between the...",
     "image_ok": true,
-    "image_file": "assets/images/horseshoe_worm.jpg"
+    "image_file": "assets/images/horseshoe_worm.jpg",
+    "origin_mya": 518,
+    "end_mya": 0,
+    "origin_label": "~518 Ma (Early Cambrian)",
+    "end_label": "Present"
   },
   {
     "id": "banded_snail",
@@ -1482,7 +1874,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Cepaea_nemoralis",
     "extract": "Cepaea nemoralis, the grove snail, brown-lipped snail or lemon snail, is a species of air-breathing land snail, a terrestrial pulmonate gastropod mollusc. Cepaea nemoralis is the type species of the genus",
     "image_ok": true,
-    "image_file": "assets/images/banded_snail.jpg"
+    "image_file": "assets/images/banded_snail.jpg",
+    "origin_mya": 66,
+    "end_mya": 0,
+    "origin_label": "~66 Ma (Paleogene, Helicidae)",
+    "end_label": "Present"
   },
   {
     "id": "whelk",
@@ -1497,7 +1893,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Whelk",
     "extract": "Whelks or welks are any of several carnivorous sea snail species with a swirling, tapered shell. Many are eaten by humans, such as the common whelk of the North Atlantic. Most whelks belong to the family Buccinidae and are known as \"true whelks.\" Others, such as the dog whelk,...",
     "image_ok": true,
-    "image_file": "assets/images/whelk.jpg"
+    "image_file": "assets/images/whelk.jpg",
+    "origin_mya": 115,
+    "end_mya": 0,
+    "origin_label": "~115 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "nudibranch",
@@ -1512,7 +1912,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Nudibranch",
     "extract": "Nudibranchs are a group of soft-bodied marine gastropod molluscs, belonging to the order Nudibranchia, that shed their shells after their larval stage. They are noted for their often extraordinary colours and striking forms, and they have been given colourful nicknames to match,...",
     "image_ok": true,
-    "image_file": "assets/images/nudibranch.jpg"
+    "image_file": "assets/images/nudibranch.jpg",
+    "origin_mya": 150,
+    "end_mya": 0,
+    "origin_label": "~150 Ma (Late Jurassic, Heterobranchia)",
+    "end_label": "Present"
   },
   {
     "id": "nautilus",
@@ -1527,7 +1931,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Nautilus",
     "extract": "A nautilus is any of the various species within the cephalopod family Nautilidae. This is the sole extant family of the superfamily Nautilaceae, suborder Nautilina, order Nautilida, and subclass",
     "image_ok": true,
-    "image_file": "assets/images/nautilus.jpg"
+    "image_file": "assets/images/nautilus.jpg",
+    "origin_mya": 500,
+    "end_mya": 0,
+    "origin_label": "~500 Ma (Late Cambrian, Nautiloids)",
+    "end_label": "Present"
   },
   {
     "id": "ammonite",
@@ -1542,7 +1950,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Ammonoidea",
     "extract": "Ammonoids are extinct, typically coiled-shelled cephalopods composing the subclass Ammonoidea. They are more closely related to living octopuses, squid, and cuttlefish than they are to nautiluses, which their shells resemble. The earliest ammonoids appeared during the Emsian...",
     "image_ok": true,
-    "image_file": "assets/images/ammonite.jpg"
+    "image_file": "assets/images/ammonite.jpg",
+    "origin_mya": 409,
+    "end_mya": 66,
+    "origin_label": "~409 Ma (Early Devonian)",
+    "end_label": "~66 Ma (End-Cretaceous)"
   },
   {
     "id": "octopus",
@@ -1557,7 +1969,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Octopus",
     "extract": "An octopus is a soft-bodied, eight-limbed mollusc of the order Octopoda. The order consists of some 300 species and is grouped within the class Cephalopoda with squids, cuttlefish, and nautiloids. Like other cephalopods, an octopus is bilaterally symmetric with two eyes and a...",
     "image_ok": true,
-    "image_file": "assets/images/octopus.jpg"
+    "image_file": "assets/images/octopus.jpg",
+    "origin_mya": 330,
+    "end_mya": 0,
+    "origin_label": "~330 Ma (Carboniferous, Octopodiformes)",
+    "end_label": "Present"
   },
   {
     "id": "mussel",
@@ -1572,7 +1988,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Mussel",
     "extract": "Mussel is the common name used for members of several families of bivalve molluscs, from saltwater and freshwater habitats. These groups have in common a shell whose outline is elongated and asymmetrical compared with other edible clams, which are often more or less rounded or...",
     "image_ok": true,
-    "image_file": "assets/images/mussel.jpg"
+    "image_file": "assets/images/mussel.jpg",
+    "origin_mya": 480,
+    "end_mya": 0,
+    "origin_label": "~480 Ma (Early Ordovician, Mytilidae)",
+    "end_label": "Present"
   },
   {
     "id": "cockle",
@@ -1587,7 +2007,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Cockle_(bivalve)",
     "extract": "A cockle is a marine bivalve mollusc. Although many small edible bivalves are loosely called cockles, true cockles are species in the family",
     "image_ok": true,
-    "image_file": "assets/images/cockle.jpg"
+    "image_file": "assets/images/cockle.jpg",
+    "origin_mya": 210,
+    "end_mya": 0,
+    "origin_label": "~210 Ma (Late Triassic, Cardiidae)",
+    "end_label": "Present"
   },
   {
     "id": "rudist",
@@ -1602,7 +2026,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Rudists",
     "extract": "Rudists are a group of extinct box-, tube- or ring-shaped marine heterodont bivalves belonging to the order Hippuritida that arose during the Late Jurassic and became so diverse during the Cretaceous that they were major reef-building organisms in the Tethys Ocean, until their...",
     "image_ok": true,
-    "image_file": "assets/images/rudist.jpg"
+    "image_file": "assets/images/rudist.jpg",
+    "origin_mya": 160,
+    "end_mya": 66,
+    "origin_label": "~160 Ma (Late Jurassic)",
+    "end_label": "~66 Ma (End-Cretaceous)"
   },
   {
     "id": "moss_animal",
@@ -1617,7 +2045,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Bryozoa",
     "extract": "The Bryozoa are a phylum of simple, aquatic invertebrate animals, nearly all living in sedentary colonies. Typically about 0.5 millimetres long, they have a special feeding structure called a lophophore, a \"crown\" of tentacles used for filter feeding. The bryozoa are classified...",
     "image_ok": true,
-    "image_file": "assets/images/moss_animal.jpg"
+    "image_file": "assets/images/moss_animal.jpg",
+    "origin_mya": 480,
+    "end_mya": 0,
+    "origin_label": "~480 Ma (Early Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "flatworm",
@@ -1632,7 +2064,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Flatworm",
     "extract": "Platyhelminthes is a phylum of relatively simple bilaterian, unsegmented, soft-bodied invertebrates commonly called flatworms or flat worms. Being acoelomates, and having no specialised circulatory and respiratory organs, they are restricted to having flattened shapes that allow...",
     "image_ok": true,
-    "image_file": "assets/images/flatworm.jpg"
+    "image_file": "assets/images/flatworm.jpg",
+    "origin_mya": 550,
+    "end_mya": 0,
+    "origin_label": "~550 Ma (Ediacaran, lineage)",
+    "end_label": "Present"
   },
   {
     "id": "coral",
@@ -1647,7 +2083,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Coral",
     "extract": "Corals are colonial marine invertebrates within the subphylum Anthozoa of the phylum Cnidaria. They typically form compact colonies of many identical individual polyps. Coral species include the important reef builders that inhabit tropical oceans and secrete calcium carbonate...",
     "image_ok": true,
-    "image_file": "assets/images/coral.jpg"
+    "image_file": "assets/images/coral.jpg",
+    "origin_mya": 535,
+    "end_mya": 0,
+    "origin_label": "~535 Ma (Early Cambrian, Anthozoa)",
+    "end_label": "Present"
   },
   {
     "id": "sea_anemone",
@@ -1662,7 +2102,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sea_anemone",
     "extract": "Sea anemones are a group of predatory marine invertebrate animals constituting the order Actiniaria. Because of their colourful appearance, they are named after the Anemone, a terrestrial flowering plant. Sea anemones are classified in the phylum Cnidaria, class Anthozoa,...",
     "image_ok": true,
-    "image_file": "assets/images/sea_anemone.jpg"
+    "image_file": "assets/images/sea_anemone.jpg",
+    "origin_mya": 540,
+    "end_mya": 0,
+    "origin_label": "~540 Ma (Early Cambrian, Anthozoa)",
+    "end_label": "Present"
   },
   {
     "id": "jellyfish",
@@ -1677,7 +2121,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Jellyfish",
     "extract": "Jellyfish, also known as sea jellies or simply jellies, are the medusa-phase of certain gelatinous members of the subphylum Medusozoa, which is a major part of the phylum Cnidaria. Jellyfish are mainly free-swimming marine animals, although a few are anchored to the seabed by...",
     "image_ok": true,
-    "image_file": "assets/images/jellyfish.jpg"
+    "image_file": "assets/images/jellyfish.jpg",
+    "origin_mya": 505,
+    "end_mya": 0,
+    "origin_label": "~505 Ma (Middle Cambrian)",
+    "end_label": "Present"
   },
   {
     "id": "sponge",
@@ -1692,7 +2140,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sponge",
     "extract": "Sponges or sea sponges are primarily marine invertebrates of the animal phylum Porifera. They are filter feeders that are typically bound to the seabed, being sessile. Sponges are one of the most ancient members of living seabed community (macrobenthos), with many species being...",
     "image_ok": true,
-    "image_file": "assets/images/sponge.jpg"
+    "image_file": "assets/images/sponge.jpg",
+    "origin_mya": 660,
+    "end_mya": 0,
+    "origin_label": "~660 Ma (Cryogenian)",
+    "end_label": "Present"
   },
   {
     "id": "amoeba",
@@ -1707,7 +2159,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Amoeba",
     "extract": "An amoeba or ameba, often called an amoeboid, is a type of cell or unicellular organism with the ability to alter its shape, primarily by extending and retracting pseudopods. Amoebae do not form a single taxonomic group; instead, they are found in every major lineage of...",
     "image_ok": true,
-    "image_file": "assets/images/amoeba.jpg"
+    "image_file": "assets/images/amoeba.jpg",
+    "origin_mya": 750,
+    "end_mya": 0,
+    "origin_label": "~750 Ma (Neoproterozoic, Amoebozoa)",
+    "end_label": "Present"
   },
   {
     "id": "jelly_fungus",
@@ -1722,7 +2178,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Jelly_fungus",
     "extract": "Jelly fungi are a paraphyletic group of several heterobasidiomycete fungal orders from different classes of the subphylum Agaricomycotina: Tremellales, Dacrymycetales, Auriculariales and Sebacinales. These fungi are so named because their foliose, irregularly branched fruiting...",
     "image_ok": true,
-    "image_file": "assets/images/jelly_fungus.jpg"
+    "image_file": "assets/images/jelly_fungus.jpg",
+    "origin_mya": 150,
+    "end_mya": 0,
+    "origin_label": "~150 Ma (Jurassic, Agaricomycetes)",
+    "end_label": "Present"
   },
   {
     "id": "white_saddle",
@@ -1737,7 +2197,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Helvella_crispa",
     "extract": "Helvella crispa, also known as the fluted white elfin saddle, white saddle, elfin saddle or common helvel, is an ascomycete fungus of the family Helvellaceae. The mushroom is readily identified by its irregularly shaped whitish cap, fluted stem, and fuzzy undersurfaces. It is...",
     "image_ok": true,
-    "image_file": "assets/images/white_saddle.jpg"
+    "image_file": "assets/images/white_saddle.jpg",
+    "origin_mya": 100,
+    "end_mya": 0,
+    "origin_label": "~100 Ma (Cretaceous, Pezizales)",
+    "end_label": "Present"
   },
   {
     "id": "bay_bolete",
@@ -1752,7 +2216,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Imleria_badia",
     "extract": "Imleria badia, commonly known as the bay bolete, is a species of pored mushroom. First described scientifically by Elias Fries in 1818, the bay bolete was reclassified as Xerocomus badius in 1931, and it is still listed thus in several sources. Modern molecular phylogenetic...",
     "image_ok": true,
-    "image_file": "assets/images/bay_bolete.jpg"
+    "image_file": "assets/images/bay_bolete.jpg",
+    "origin_mya": 50,
+    "end_mya": 0,
+    "origin_label": "~50 Ma (Eocene, Boletaceae)",
+    "end_label": "Present"
   },
   {
     "id": "fly_agaric",
@@ -1767,7 +2235,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Amanita_muscaria",
     "extract": "Amanita muscaria, commonly known as the fly agaric or fly amanita or simply red toadstool, is a basidiomycete fungus of the genus Amanita. Its name may come from its historical use to kill flies or from the effects it causes. It is a distinctive, large, white-gilled mushroom...",
     "image_ok": true,
-    "image_file": "assets/images/fly_agaric.jpg"
+    "image_file": "assets/images/fly_agaric.jpg",
+    "origin_mya": 60,
+    "end_mya": 0,
+    "origin_label": "~60 Ma (Paleocene, Amanita)",
+    "end_label": "Present"
   },
   {
     "id": "sunflower",
@@ -1782,7 +2254,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Common_sunflower",
     "extract": "The common sunflower is a large annual forb in the daisy family Asteraceae. The most common varieties have large yellow orange flowers heads on a tall stem. The flowers produce seeds in a floret, that follows the fibonacci sequence. The domesticated form of common sunflower is...",
     "image_ok": true,
-    "image_file": "assets/images/sunflower.jpg"
+    "image_file": "assets/images/sunflower.jpg",
+    "origin_mya": 50,
+    "end_mya": 0,
+    "origin_label": "~50 Ma (Eocene, Asteraceae)",
+    "end_label": "Present"
   },
   {
     "id": "hemp",
@@ -1797,7 +2273,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Hemp",
     "extract": "The term hemp is the vernacular English-language word designating the plant Cannabis sativa, which can be used to make a wide range of commercial products, including paper, rope, textiles, clothing, biodegradable plastics, paint, insulation, biofuel, food, medicines, and animal...",
     "image_ok": true,
-    "image_file": "assets/images/hemp.jpg"
+    "image_file": "assets/images/hemp.jpg",
+    "origin_mya": 28,
+    "end_mya": 0,
+    "origin_label": "~28 Ma (Oligocene, Cannabis)",
+    "end_label": "Present"
   },
   {
     "id": "carrot",
@@ -1812,7 +2292,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Carrot",
     "extract": "The carrot is a root vegetable in the umbellifer family Apiaceae. Carrots are typically orange in colour due to their beta-carotene content, which makes them a rich source of vitamin A. Heirloom variants may be white, yellow, red, purple, or black. They are biennial",
     "image_ok": true,
-    "image_file": "assets/images/carrot.jpg"
+    "image_file": "assets/images/carrot.jpg",
+    "origin_mya": 60,
+    "end_mya": 0,
+    "origin_label": "~60 Ma (Paleocene, Apiaceae)",
+    "end_label": "Present"
   },
   {
     "id": "rose",
@@ -1827,7 +2311,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Rose",
     "extract": "A rose is either a woody perennial flowering plant of the genus Rosa, in the family Rosaceae, or the flower it bears. There are over three hundred species and tens of thousands of cultivars. The plants range in size and form, from trailing and erect shrubs to climbers up to 7...",
     "image_ok": true,
-    "image_file": "assets/images/rose.jpg"
+    "image_file": "assets/images/rose.jpg",
+    "origin_mya": 55,
+    "end_mya": 0,
+    "origin_label": "~55 Ma (Eocene, Rosaceae)",
+    "end_label": "Present"
   },
   {
     "id": "turkey_oak",
@@ -1842,7 +2330,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Quercus_cerris",
     "extract": "Quercus cerris, the Turkey oak or Austrian oak, is a species of oak in the beech family (Fagaceae). It is native to southern and south-eastern Europe, Asia Minor, and the Levant, but has been introduced outside its range. It is the type species of Quercus sect. Cerris, a section...",
     "image_ok": true,
-    "image_file": "assets/images/turkey_oak.jpg"
+    "image_file": "assets/images/turkey_oak.jpg",
+    "origin_mya": 56,
+    "end_mya": 0,
+    "origin_label": "~56 Ma (Early Eocene, Quercus)",
+    "end_label": "Present"
   },
   {
     "id": "tomato",
@@ -1857,7 +2349,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Tomato",
     "extract": "The tomato is a plant whose fruit is an edible berry that is eaten as a vegetable. The tomato is a member of the nightshade family that includes tobacco, potato, and chili peppers. It originated from western South America, and may have been domesticated there, in Mexico, or in...",
     "image_ok": true,
-    "image_file": "assets/images/tomato.jpg"
+    "image_file": "assets/images/tomato.jpg",
+    "origin_mya": 52,
+    "end_mya": 0,
+    "origin_label": "~52 Ma (Early Eocene, Solanaceae)",
+    "end_label": "Present"
   },
   {
     "id": "magnolia",
@@ -1872,7 +2368,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Magnolia",
     "extract": "Magnolia is a large genus of about 210 to 340 flowering plant species in the subfamily Magnolioideae of the family Magnoliaceae. The natural range of Magnolia species is disjunct, with a main center in east, west, south and southeast Asia and a secondary center in South America,...",
     "image_ok": true,
-    "image_file": "assets/images/magnolia.jpg"
+    "image_file": "assets/images/magnolia.jpg",
+    "origin_mya": 95,
+    "end_mya": 0,
+    "origin_label": "~95 Ma (Late Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "lily",
@@ -1887,7 +2387,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Lilium",
     "extract": "Lilium is a genus of herbaceous flowering plants growing from bulbs, all with large and often prominent flowers. Lilies are a group of flowering plants which are important in culture and literature in much of the world. Most species are native to the Northern Hemisphere and...",
     "image_ok": true,
-    "image_file": "assets/images/lily.jpg"
+    "image_file": "assets/images/lily.jpg",
+    "origin_mya": 65,
+    "end_mya": 0,
+    "origin_label": "~65 Ma (Paleocene, Liliaceae)",
+    "end_label": "Present"
   },
   {
     "id": "oat",
@@ -1902,7 +2406,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Oat",
     "extract": "The oat, sometimes called the common oat, is a species of cereal grass (Avena) grown for fodder and for its seed, which is known by the same name. Oats appear to have been domesticated as a secondary crop, as their seeds resembled those of other cereals closely enough for them...",
     "image_ok": true,
-    "image_file": "assets/images/oat.jpg"
+    "image_file": "assets/images/oat.jpg",
+    "origin_mya": 66,
+    "end_mya": 0,
+    "origin_label": "~66 Ma (Late Cretaceous, Poaceae)",
+    "end_label": "Present"
   },
   {
     "id": "orchid",
@@ -1917,7 +2425,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Orchid",
     "extract": "Orchids are plants that belong to the family Orchidaceae, a diverse and widespread group of flowering plants with blooms that are often colourful and fragrant. Orchids are cosmopolitan plants, living in diverse habitats on every continent except Antarctica. The world's richest...",
     "image_ok": true,
-    "image_file": "assets/images/orchid.jpg"
+    "image_file": "assets/images/orchid.jpg",
+    "origin_mya": 80,
+    "end_mya": 0,
+    "origin_label": "~80 Ma (Late Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "bay_laurel",
@@ -1932,7 +2444,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Laurus_nobilis",
     "extract": "Laurus nobilis is an aromatic evergreen tree or large shrub in the flowering plant family Lauraceae. It has green, glabrous (smooth) leaves, a stem up to 1 m (3.3 ft) in diameter, and a height up to 20 m (66 ft).. Common names include bay tree, bay laurel, sweet bay, true...",
     "image_ok": true,
-    "image_file": "assets/images/bay_laurel.jpg"
+    "image_file": "assets/images/bay_laurel.jpg",
+    "origin_mya": 100,
+    "end_mya": 0,
+    "origin_label": "~100 Ma (Mid-Cretaceous, Lauraceae)",
+    "end_label": "Present"
   },
   {
     "id": "water_lily",
@@ -1947,7 +2463,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Nymphaeaceae",
     "extract": "Nymphaeaceae is a family of flowering plants, commonly called water lilies. They live as rhizomatous aquatic herbs in temperate and tropical climates around the world. The family contains five genera with about 70 known species. Water lilies are rooted in soil in bodies of...",
     "image_ok": true,
-    "image_file": "assets/images/water_lily.jpg"
+    "image_file": "assets/images/water_lily.jpg",
+    "origin_mya": 125,
+    "end_mya": 0,
+    "origin_label": "~125 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "welwitschia",
@@ -1962,7 +2482,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Welwitschia",
     "extract": "Welwitschia is a monotypic genus of gnetophytes containing only the species Welwitschia mirabilis. It is named after the Austrian botanist Friedrich Welwitsch, who documented the plant in the 1850s. In common use, it is sometimes referred to as the tree tumbo or onyanga. It is...",
     "image_ok": true,
-    "image_file": "assets/images/welwitschia.jpg"
+    "image_file": "assets/images/welwitschia.jpg",
+    "origin_mya": 112,
+    "end_mya": 0,
+    "origin_label": "~112 Ma (Early Cretaceous)",
+    "end_label": "Present"
   },
   {
     "id": "ginkgo",
@@ -1977,7 +2501,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Ginkgo_biloba",
     "extract": "Ginkgo biloba, commonly known as ginkgo, also known as the maidenhair tree, and often misspelled \"gingko\" is a species of gymnosperm tree native to East Asia. It is the last living species in the order Ginkgoales, which first appeared over 290 million years ago. Fossils similar...",
     "image_ok": true,
-    "image_file": "assets/images/ginkgo.jpg"
+    "image_file": "assets/images/ginkgo.jpg",
+    "origin_mya": 270,
+    "end_mya": 0,
+    "origin_label": "~270 Ma (Early Permian)",
+    "end_label": "Present"
   },
   {
     "id": "bracken_fern",
@@ -1992,7 +2520,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Bracken",
     "extract": "Bracken (Pteridium) is a genus of large, cosmopolitan, coarse ferns in the family Dennstaedtiaceae. Brackens are noted for their large, highly divided fronds and are found on all continents except Antarctica; their typical habitat is moorland. The word bracken is of Old Norse...",
     "image_ok": true,
-    "image_file": "assets/images/bracken_fern.jpg"
+    "image_file": "assets/images/bracken_fern.jpg",
+    "origin_mya": 55,
+    "end_mya": 0,
+    "origin_label": "~55 Ma (Eocene, Pteridium)",
+    "end_label": "Present"
   },
   {
     "id": "scots_pine",
@@ -2007,7 +2539,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Pinus_sylvestris",
     "extract": "Pinus sylvestris is a species of conifer, a pine, in the family Pinaceae. It is native to Eurasia. It is known as the Scots pine in English, alternatively as the Scotch pine in the United States, and occasionally the Baltic pine or European red pine. It can readily be identified...",
     "image_ok": true,
-    "image_file": "assets/images/scots_pine.jpg"
+    "image_file": "assets/images/scots_pine.jpg",
+    "origin_mya": 140,
+    "end_mya": 0,
+    "origin_label": "~140 Ma (Early Cretaceous, Pinus)",
+    "end_label": "Present"
   },
   {
     "id": "liverwort",
@@ -2022,7 +2558,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Liverwort",
     "extract": "Liverworts are non-vascular land plants in the division Marchantiophyta. Liverworts, mosses, and hornworts are collectively known as bryophytes. Like mosses and hornworts, liverworts have a gametophyte-dominant life cycle in which the sporophyte is dependent on the",
     "image_ok": true,
-    "image_file": "assets/images/liverwort.jpg"
+    "image_file": "assets/images/liverwort.jpg",
+    "origin_mya": 470,
+    "end_mya": 0,
+    "origin_label": "~470 Ma (Middle Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "moss",
@@ -2037,7 +2577,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Moss",
     "extract": "Mosses are small, non-vascular flowerless plants in the taxonomic division Bryophyta sensu stricto. Bryophyta sensu lato may also refer to the parent group, bryophytes, which comprises liverworts, mosses, and hornworts. Mosses typically form dense green clumps or mats, often in...",
     "image_ok": true,
-    "image_file": "assets/images/moss.jpg"
+    "image_file": "assets/images/moss.jpg",
+    "origin_mya": 450,
+    "end_mya": 0,
+    "origin_label": "~450 Ma (Late Ordovician)",
+    "end_label": "Present"
   },
   {
     "id": "sea_lettuce",
@@ -2052,7 +2596,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Sea_lettuce",
     "extract": "The sea lettuces comprise the genus Ulva, a group of edible green algae that are widely distributed along the coasts of the world's oceans. The type species within the genus Ulva is Ulva lactuca, lactuca being Latin for \"lettuce\". The genus also includes the species previously...",
     "image_ok": true,
-    "image_file": "assets/images/sea_lettuce.jpg"
+    "image_file": "assets/images/sea_lettuce.jpg",
+    "origin_mya": 750,
+    "end_mya": 0,
+    "origin_label": "~750 Ma (Neoproterozoic, Ulvophyceae)",
+    "end_label": "Present"
   },
   {
     "id": "stonewort",
@@ -2067,7 +2615,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Charales",
     "extract": "Charales is an order of freshwater green algae in the division Charophyta, class Charophyceae, commonly known as stoneworts. Depending on the treatment of the genus Nitellopsis, living (extant) species are placed into either one family (Characeae) or two. Further families are...",
     "image_ok": true,
-    "image_file": "assets/images/stonewort.jpg"
+    "image_file": "assets/images/stonewort.jpg",
+    "origin_mya": 440,
+    "end_mya": 0,
+    "origin_label": "~440 Ma (Early Silurian)",
+    "end_label": "Present"
   },
   {
     "id": "eyelash_weed",
@@ -2082,7 +2634,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Red_algae",
     "extract": "Red algae, or Rhodophyta, make up one of the oldest and largest phyla of eukaryotic algae, containing over 7,000 recognized species within over 900 genera amidst ongoing taxonomic revisions. The majority of species (6,793) are in the class Florideophyceae, and mostly consist of...",
     "image_ok": true,
-    "image_file": "assets/images/eyelash_weed.jpg"
+    "image_file": "assets/images/eyelash_weed.jpg",
+    "origin_mya": 1600,
+    "end_mya": 0,
+    "origin_label": "~1.6 Ga (Mesoproterozoic, Red algae)",
+    "end_label": "Present"
   },
   {
     "id": "archaeon",
@@ -2097,7 +2653,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Archaea",
     "extract": "Archaea is a domain of organisms. Traditionally, Archaea included only its prokaryotic members, but has since been found to be paraphyletic, as eukaryotes are likely to have evolved from archaea. Even though the domain Archaea cladistically includes eukaryotes, the term archaea...",
     "image_ok": true,
-    "image_file": "assets/images/archaeon.jpg"
+    "image_file": "assets/images/archaeon.jpg",
+    "origin_mya": 3500,
+    "end_mya": 0,
+    "origin_label": "~3.5 Ga (Paleoarchean)",
+    "end_label": "Present"
   },
   {
     "id": "cyanobacteria",
@@ -2112,7 +2672,11 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Cyanobacteria",
     "extract": "Cyanobacteria are a group of autotrophic gram-negative bacteria of the phylum Cyanobacteriota that can obtain biological energy via oxygenic photosynthesis. Cyanobacteria originated in a freshwater or terrestrial environment, and first appeared in the middle Archean eon. They...",
     "image_ok": true,
-    "image_file": "assets/images/cyanobacteria.jpg"
+    "image_file": "assets/images/cyanobacteria.jpg",
+    "origin_mya": 2700,
+    "end_mya": 0,
+    "origin_label": "~2.7–3.5 Ga (Archean)",
+    "end_label": "Present"
   },
   {
     "id": "spirochaete",
@@ -2127,6 +2691,10 @@
     "wiki_url": "https://en.wikipedia.org/wiki/Spirochaete",
     "extract": "A spirochaete or spirochete is a member of the phylum Spirochaetota, which contains distinctive diderm (double-membrane) Gram-negative bacteria, most of which have long, helically coiled cells. Spirochaetes are chemoheterotrophic in nature, with lengths between 3 and 500 μm and...",
     "image_ok": true,
-    "image_file": "assets/images/spirochaete.jpg"
+    "image_file": "assets/images/spirochaete.jpg",
+    "origin_mya": 3000,
+    "end_mya": 0,
+    "origin_label": "~3.0 Ga (Archean, bacterial lineage)",
+    "end_label": "Present"
   }
 ]

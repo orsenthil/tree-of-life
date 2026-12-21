@@ -7,12 +7,14 @@
   <style>
     :root {
       --bg: #f4f2ed;
-      --panel: rgba(255, 255, 255, 0.94);
+      --panel: rgba(255, 255, 255, 0.96);
       --border: rgba(15, 23, 42, 0.12);
       --text: #0f172a;
       --muted: #475569;
       --accent: #0f766e;
-      --shadow: 0 10px 30px rgba(15, 23, 42, 0.10);
+      --extant: #059669;
+      --extinct: #b91c1c;
+      --shadow: 0 12px 34px rgba(15, 23, 42, 0.12);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
@@ -53,13 +55,14 @@
       background: #fdfcfa;
     }
 
-    /* Pulse highlight when flying to a searched organism */
+    /* Pulse highlight when flying to a searched item */
     @keyframes pulseRing {
       0%   { stroke-width: 16px; stroke: #f59e0b; }
       50%  { stroke-width: 28px; stroke: #0f766e; }
       100% { stroke-width: 16px; stroke: #f59e0b; }
     }
-    .org-node.search-hit .ring-outer {
+    .wiki-link.search-hit .ring-outer,
+    .wiki-link.search-hit rect {
       animation: pulseRing 0.9s ease-in-out 3;
     }
 
@@ -114,7 +117,7 @@
     /* Search */
     .search-wrap {
       position: relative;
-      width: 280px;
+      width: 290px;
     }
     #search-input {
       width: 100%;
@@ -145,7 +148,7 @@
       top: calc(100% + 8px);
       left: 0;
       right: 0;
-      max-height: 320px;
+      max-height: 340px;
       overflow-y: auto;
       background: #ffffff;
       border: 1px solid var(--border);
@@ -205,21 +208,21 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* Hover Info Card */
+    /* Unified Hover Info Card with Evolutionary Timeline */
     #info-card {
       position: fixed;
       left: 16px;
       bottom: 16px;
-      width: 340px;
+      width: 390px;
       max-width: calc(100vw - 32px);
       background: var(--panel);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 14px 16px;
+      padding: 15px 17px;
       box-shadow: var(--shadow);
-      z-index: 20;
+      z-index: 25;
       opacity: 0;
       transform: translateY(8px);
       pointer-events: none;
@@ -228,43 +231,166 @@
     #info-card.visible {
       opacity: 1;
       transform: translateY(0);
+      pointer-events: auto;
     }
     #info-card .meta {
       display: flex;
       align-items: center;
-      gap: 8px;
-      margin-bottom: 4px;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 3px;
     }
     #info-card .title {
       font-size: 16px;
       font-weight: 700;
+      color: var(--text);
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .badge-kind {
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .badge-extant {
+      background: #d1fae5;
+      color: #065f46;
+    }
+    .badge-extinct {
+      background: #1e293b;
+      color: #ffffff;
     }
     #info-card .sci {
       font-family: Georgia, serif;
       font-style: italic;
       font-size: 13px;
       color: var(--muted);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
+
+    /* Evolutionary Timeline Box */
+    .timeline-box {
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 11px;
+      padding: 10px 11px 9px;
+      margin-bottom: 10px;
+    }
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      margin-bottom: 7px;
+    }
+    .timeline-track {
+      position: relative;
+      height: 12px;
+      border-radius: 99px;
+      background: linear-gradient(
+        90deg,
+        #e2e8f0 0%,
+        #e2e8f0 32%,
+        #dbeafe 32%,
+        #dbeafe 54%,
+        #fef3c7 54%,
+        #fef3c7 75%,
+        #dcfce7 75%,
+        #dcfce7 100%
+      );
+      overflow: visible;
+      margin-bottom: 6px;
+    }
+    .timeline-span {
+      position: absolute;
+      top: 1px;
+      height: 10px;
+      border-radius: 99px;
+      min-width: 8px;
+      transition: left 0.2s ease, width 0.2s ease;
+    }
+    .timeline-span.extant {
+      background: linear-gradient(90deg, #0f766e, #10b981);
+      box-shadow: 0 0 0 1px rgba(15, 118, 110, 0.25);
+    }
+    .timeline-span.extinct {
+      background: linear-gradient(90deg, #991b1b, #ef4444);
+      box-shadow: 0 0 0 1px rgba(185, 28, 28, 0.25);
+    }
+    .timeline-dot-start, .timeline-dot-end {
+      position: absolute;
+      top: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.3);
+    }
+    .timeline-dot-start { background: #0f172a; }
+    .timeline-dot-end.extant { background: #059669; }
+    .timeline-dot-end.extinct { background: #dc2626; }
+    .timeline-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9.5px;
+      color: #64748b;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 7px;
+    }
+    .timeline-dates {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 11.5px;
+      line-height: 1.3;
+    }
+    .timeline-dates .lbl {
+      display: block;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      font-weight: 600;
+    }
+    .timeline-dates .val {
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .timeline-dates .val.present { color: #047857; }
+    .timeline-dates .val.extinct { color: #b91c1c; }
+
     #info-card .extract {
       font-size: 12.5px;
-      line-height: 1.48;
+      line-height: 1.5;
       color: #334155;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
-    #info-card .cta {
+    #info-card .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    #card-wiki-link {
       font-size: 12px;
       font-weight: 600;
       color: var(--accent);
+      text-decoration: none;
     }
-    .extinct-tag {
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 6px;
-      background: #1e293b;
-      color: #fff;
-      letter-spacing: 0.04em;
+    #card-wiki-link:hover { text-decoration: underline; }
+    .card-tip {
+      font-size: 11px;
+      color: #64748b;
     }
 
     /* Bottom-right Hint */
@@ -295,12 +421,12 @@
         <div class="brand-dot"></div>
         <div>
           <h1>Tree of Life</h1>
-          <span>142 species · Click any photo for Wikipedia</span>
+          <span>185 Wikipedia entries · Hover for summary &amp; timeline</span>
         </div>
       </div>
       <div class="search-wrap">
         <span class="search-icon">⌕</span>
-        <input id="search-input" type="search" placeholder="Search species or clade (/)..." autocomplete="off" />
+        <input id="search-input" type="search" placeholder="Search species, clade, or domain (/)..." autocomplete="off" />
         <div id="search-results"></div>
       </div>
     </div>
@@ -321,14 +447,48 @@
   <aside id="info-card" aria-live="polite">
     <div class="meta">
       <span class="title" id="card-title"></span>
-      <span class="extinct-tag" id="card-extinct" style="display:none">EXTINCT</span>
+      <span class="badge badge-kind" id="card-kind"></span>
+      <span class="badge" id="card-status"></span>
     </div>
     <div class="sci" id="card-sci"></div>
+
+    <div class="timeline-box">
+      <div class="timeline-header">
+        <span>Evolutionary Timeline</span>
+        <span id="tl-scale-note">Log deep-time scale</span>
+      </div>
+      <div class="timeline-track">
+        <div class="timeline-span" id="tl-span"></div>
+        <div class="timeline-dot-start" id="tl-dot-start"></div>
+        <div class="timeline-dot-end" id="tl-dot-end"></div>
+      </div>
+      <div class="timeline-ticks">
+        <span>4.0 Ga</span>
+        <span>541 Ma</span>
+        <span>252 Ma</span>
+        <span>66 Ma</span>
+        <span>Now</span>
+      </div>
+      <div class="timeline-dates">
+        <div>
+          <span class="lbl">First Originated</span>
+          <span class="val" id="tl-origin"></span>
+        </div>
+        <div>
+          <span class="lbl">Existed Until</span>
+          <span class="val" id="tl-end"></span>
+        </div>
+      </div>
+    </div>
+
     <div class="extract" id="card-extract"></div>
-    <div class="cta">Click medallion to open Wikipedia ↗</div>
+    <div class="card-footer">
+      <a id="card-wiki-link" href="#" target="_blank" rel="noopener noreferrer">Read full article on Wikipedia ↗</a>
+      <span class="card-tip">Click node to open</span>
+    </div>
   </aside>
 
-  <div class="hint">Scroll to zoom · Drag to pan · Click any organism or clade for Wikipedia</div>
+  <div class="hint">Scroll to zoom · Drag to pan · Hover any photo, clade, or domain for summary &amp; timeline</div>
 
   <script>
     const SVG_W = 3660;
@@ -343,9 +503,16 @@
     const searchResults = document.getElementById("search-results");
     const infoCard = document.getElementById("info-card");
     const cardTitle = document.getElementById("card-title");
+    const cardKind = document.getElementById("card-kind");
+    const cardStatus = document.getElementById("card-status");
     const cardSci = document.getElementById("card-sci");
     const cardExtract = document.getElementById("card-extract");
-    const cardExtinct = document.getElementById("card-extinct");
+    const cardWikiLink = document.getElementById("card-wiki-link");
+    const tlSpan = document.getElementById("tl-span");
+    const tlDotStart = document.getElementById("tl-dot-start");
+    const tlDotEnd = document.getElementById("tl-dot-end");
+    const tlOrigin = document.getElementById("tl-origin");
+    const tlEnd = document.getElementById("tl-end");
 
     let scale = 0.25;
     let tx = 0;
@@ -356,7 +523,35 @@
     let startY = 0;
     let startTx = 0;
     let startTy = 0;
-    let organisms = [];
+    let entries = [];
+    let hideTimer = null;
+
+    // Map Mya (4000 -> 0) onto [0%, 100%] using a smooth piecewise-log scale aligned with geological eras:
+    // 4000 Ma -> 0%, 541 Ma -> 32%, 252 Ma -> 54%, 66 Ma -> 75%, 0 Ma -> 100%
+    function myaToPercent(mya) {
+      if (mya <= 0) return 100;
+      const anchors = [
+        [4000, 0],
+        [541, 32],
+        [252, 54],
+        [66, 75],
+        [5, 92],
+        [0.00001, 99.4],
+        [0, 100],
+      ];
+      if (mya >= 4000) return 0;
+      for (let i = 0; i < anchors.length - 1; i++) {
+        const [m1, p1] = anchors[i];
+        const [m2, p2] = anchors[i + 1];
+        if (mya <= m1 && mya >= m2) {
+          const t = m2 > 0
+            ? (Math.log(m1) - Math.log(mya)) / (Math.log(m1) - Math.log(m2))
+            : (m1 - mya) / m1;
+          return p1 + t * (p2 - p1);
+        }
+      }
+      return 100;
+    }
 
     function applyTransform(animate = false) {
       stage.style.transition = animate ? "transform 0.42s cubic-bezier(0.22, 1, 0.36, 1)" : "none";
@@ -425,11 +620,9 @@
       if (!isDragging) return;
       isDragging = false;
       viewport.classList.remove("dragging");
-      // Reset didDrag on next tick so click handler can inspect it
       setTimeout(() => { didDrag = false; }, 0);
     });
 
-    // Prevent accidental Wikipedia navigation after a pan drag
     stage.addEventListener("click", (e) => {
       if (didDrag) {
         e.preventDefault();
@@ -467,7 +660,7 @@
       }
     });
 
-    // Search UI
+    // Search UI (searches all 185 organisms, clades, and domains)
     function renderSearch(query) {
       const q = query.trim().toLowerCase();
       if (!q) {
@@ -475,11 +668,12 @@
         searchResults.innerHTML = "";
         return;
       }
-      const matches = organisms.filter(o =>
+      const matches = entries.filter(o =>
         o.name.toLowerCase().includes(q) ||
         o.sci.toLowerCase().includes(q) ||
-        o.clade.toLowerCase().includes(q)
-      ).slice(0, 12);
+        o.clade.toLowerCase().includes(q) ||
+        o.kind.toLowerCase().includes(q)
+      ).slice(0, 14);
 
       if (!matches.length) {
         searchResults.innerHTML = `<div class="search-item"><span class="sci">No matches found</span></div>`;
@@ -491,24 +685,24 @@
         <div class="search-item ${idx === 0 ? "active" : ""}" data-id="${o.id}">
           <div>
             <div><strong>${o.name}</strong></div>
-            <div class="sci">${o.sci}</div>
+            <div class="sci">${o.sci} · ${o.originLabel}</div>
           </div>
-          <span class="clade-pill">${o.clade.replace("_", " ")}</span>
+          <span class="clade-pill">${o.kind === "organism" ? o.clade.replace("_", " ") : o.kind}</span>
         </div>
       `).join("");
       searchResults.classList.add("open");
 
       searchResults.querySelectorAll(".search-item[data-id]").forEach(el => {
-        el.addEventListener("click", () => selectOrganism(el.dataset.id));
+        el.addEventListener("click", () => selectEntry(el.dataset.id));
       });
     }
 
-    function selectOrganism(id) {
-      const o = organisms.find(x => x.id === id);
+    function selectEntry(id) {
+      const o = entries.find(x => x.id === id);
       if (!o) return;
       searchResults.classList.remove("open");
       searchInput.blur();
-      flyTo(o.cx, o.cy, 1.25);
+      flyTo(o.cx, o.cy, o.kind === "domain" ? 0.85 : 1.25);
       o.el.classList.remove("search-hit");
       void o.el.offsetWidth;
       o.el.classList.add("search-hit");
@@ -519,7 +713,7 @@
     searchInput.addEventListener("keydown", (e) => {
       if (e.key === "Enter") {
         const first = searchResults.querySelector(".search-item[data-id]");
-        if (first) selectOrganism(first.dataset.id);
+        if (first) selectEntry(first.dataset.id);
       }
     });
     document.addEventListener("click", (e) => {
@@ -527,34 +721,78 @@
     });
 
     function showCard(o) {
+      if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
       cardTitle.textContent = o.name;
+      cardKind.textContent = o.kind === "organism" ? o.clade.replace("_", " ") : o.kind;
+      const isExtinct = o.extinct || o.endMya > 0;
+      cardStatus.textContent = isExtinct ? "Extinct" : "Extant";
+      cardStatus.className = "badge " + (isExtinct ? "badge-extinct" : "badge-extant");
       cardSci.textContent = o.sci;
-      cardExtract.textContent = o.extract || "Explore this species in detail on Wikipedia.";
-      cardExtinct.style.display = o.extinct ? "inline-block" : "none";
+      cardExtract.textContent = o.extract || "Explore this topic in detail on Wikipedia.";
+      cardWikiLink.href = o.wiki;
+
+      // Update evolutionary timeline bar
+      const pStart = myaToPercent(o.originMya);
+      const pEnd = myaToPercent(o.endMya);
+      const leftPct = Math.min(pStart, pEnd);
+      const widthPct = Math.max(1.2, Math.abs(pEnd - pStart));
+
+      tlSpan.style.left = `${leftPct}%`;
+      tlSpan.style.width = `${widthPct}%`;
+      tlSpan.className = "timeline-span " + (isExtinct ? "extinct" : "extant");
+
+      tlDotStart.style.left = `${pStart}%`;
+      tlDotEnd.style.left = `${pEnd}%`;
+      tlDotEnd.className = "timeline-dot-end " + (isExtinct ? "extinct" : "extant");
+
+      tlOrigin.textContent = o.originLabel;
+      tlEnd.textContent = isExtinct ? o.endLabel : "Present (Current)";
+      tlEnd.className = "val " + (isExtinct ? "extinct" : "present");
+
       infoCard.classList.add("visible");
     }
 
+    function scheduleHideCard() {
+      if (hideTimer) clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => {
+        infoCard.classList.remove("visible");
+      }, 240);
+    }
+
+    // Keep hover card open when pointer glides onto it so users can read or click Wikipedia link
+    infoCard.addEventListener("mouseenter", () => {
+      if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
+    });
+    infoCard.addEventListener("mouseleave", scheduleHideCard);
+
     function wireInlineSvg(svgEl) {
-      const nodes = svgEl.querySelectorAll("a.org-node");
-      organisms = Array.from(nodes).map(el => ({
+      const nodes = svgEl.querySelectorAll("a.wiki-link");
+      entries = Array.from(nodes).map(el => ({
         id: el.dataset.id,
+        kind: el.dataset.kind || "organism",
         name: el.dataset.name,
-        sci: el.dataset.sci,
-        clade: el.dataset.clade,
+        sci: el.dataset.sci || "",
+        clade: el.dataset.clade || "",
         extinct: el.dataset.extinct === "true",
+        originMya: parseFloat(el.dataset.originMya || "0"),
+        endMya: parseFloat(el.dataset.endMya || "0"),
+        originLabel: el.dataset.originLabel || "",
+        endLabel: el.dataset.endLabel || "Present",
+        wiki: el.dataset.wiki || el.getAttribute("href"),
         extract: el.dataset.extract || "",
-        cx: parseFloat(el.dataset.cx),
-        cy: parseFloat(el.dataset.cy),
+        cx: parseFloat(el.dataset.cx || "1830"),
+        cy: parseFloat(el.dataset.cy || "2136"),
         el,
       }));
 
-      organisms.forEach(o => {
+      entries.forEach(o => {
         o.el.addEventListener("mouseenter", () => showCard(o));
-        o.el.addEventListener("mouseleave", () => infoCard.classList.remove("visible"));
+        o.el.addEventListener("mouseleave", scheduleHideCard);
+        o.el.addEventListener("focus", () => showCard(o));
+        o.el.addEventListener("blur", scheduleHideCard);
       });
     }
 
-    // Load standalone SVG inline (or fall back to <object> if opened via file://)
     async function init() {
       fitToScreen(false);
       try {

@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "organisms_enriched.json"
+CLADES_FILE = ROOT / "data" / "clades_and_domains.json"
 OUT_SVG = ROOT / "tree-of-life.svg"
 
 SCALE = 4.0
@@ -339,6 +340,9 @@ def b64_jpeg(path: Path) -> str:
 def build_svg():
     orgs = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     orgs = resolve_overlaps(orgs)
+    clades_domains = json.loads(CLADES_FILE.read_text(encoding="utf-8"))
+    clades_list = [c for c in clades_domains if c["kind"] == "clade"]
+    domains_map = {c["id"]: c for c in clades_domains if c["kind"] == "domain"}
 
     parts = []
     parts.append(f'''<?xml version="1.0" encoding="UTF-8"?>
@@ -452,20 +456,29 @@ def build_svg():
         parts.append(f'    <path class="branch" d="{d_scaled}" stroke="{color}" stroke-width="{sw_scaled:.1f}"{extra_str}/>')
     parts.append('  </g>\n')
 
-    # Layer 2: Clickable Clade Ribbon Badges
+    # Layer 2: Clickable Clade Ribbon Badges (with unified hover metadata & timelines)
     parts.append('  <g id="clades-layer">')
-    for label, wiki, x, y, color, angle in CLADE_BADGES:
-        cx, cy = x * SCALE, y * SCALE
+    for c in clades_list:
+        label = c["name"]
+        cx, cy = c["x"] * SCALE, c["y"] * SCALE
         bw = max(130, len(label) * 16.5 + 36)
         bh = 44
-        url = f"https://en.wikipedia.org/wiki/{wiki}"
+        url = html.escape(c["wiki_url"])
+        name_esc = html.escape(label)
+        ext_esc = html.escape(c.get("extract", ""))
+        o_lbl = html.escape(c["origin_label"])
+        e_lbl = html.escape(c["end_label"])
         parts.append(
-            f'    <a class="clade-badge" href="{url}" target="_blank" rel="noopener noreferrer" '
-            f'data-clade-label="{html.escape(label)}" data-wiki="{url}">\n'
-            f'      <title>{html.escape(label)} — Open on Wikipedia</title>\n'
-            f'      <g transform="translate({cx:.1f},{cy:.1f}) rotate({angle})">\n'
-            f'        <rect x="{-bw/2:.1f}" y="{-bh/2:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="22" fill="{color}" stroke="#fdfcfa" stroke-width="4"/>\n'
-            f'        <text class="clade-text" x="0" y="1">{html.escape(label)}</text>\n'
+            f'    <a class="clade-badge wiki-link" href="{url}" target="_blank" rel="noopener noreferrer" '
+            f'id="node-{c["id"]}" data-id="{c["id"]}" data-kind="clade" data-name="{name_esc}" data-sci="Clade" '
+            f'data-clade="{name_esc}" data-extinct="false" '
+            f'data-origin-mya="{c["origin_mya"]}" data-end-mya="{c["end_mya"]}" '
+            f'data-origin-label="{o_lbl}" data-end-label="{e_lbl}" '
+            f'data-wiki="{url}" data-extract="{ext_esc}" data-cx="{cx:.1f}" data-cy="{cy:.1f}">\n'
+            f'      <title>{name_esc} (Clade) · {o_lbl} → {e_lbl} — Click for Wikipedia</title>\n'
+            f'      <g transform="translate({cx:.1f},{cy:.1f}) rotate({c["angle"]})">\n'
+            f'        <rect x="{-bw/2:.1f}" y="{-bh/2:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="22" fill="{c["color"]}" stroke="#fdfcfa" stroke-width="4"/>\n'
+            f'        <text class="clade-text" x="0" y="1">{name_esc}</text>\n'
             f'      </g>\n'
             f'    </a>'
         )
@@ -483,6 +496,8 @@ def build_svg():
         name_esc = html.escape(o["name"])
         sci_esc = html.escape(o["sci"])
         ext_esc = html.escape(o.get("extract", ""))
+        o_lbl = html.escape(o["origin_label"])
+        e_lbl = html.escape(o["end_label"])
         img_path = ROOT / o["image_file"]
         data_uri = b64_jpeg(img_path)
 
@@ -499,11 +514,13 @@ def build_svg():
         sci_y = cy + r + 52
 
         parts.append(
-            f'    <a class="org-node" href="{html.escape(wiki_url)}" target="_blank" rel="noopener noreferrer" '
-            f'id="node-{oid}" data-id="{oid}" data-name="{name_esc}" data-sci="{sci_esc}" '
+            f'    <a class="org-node wiki-link" href="{html.escape(wiki_url)}" target="_blank" rel="noopener noreferrer" '
+            f'id="node-{oid}" data-id="{oid}" data-kind="organism" data-name="{name_esc}" data-sci="{sci_esc}" '
             f'data-clade="{o["clade"]}" data-extinct="{"true" if o.get("extinct") else "false"}" '
+            f'data-origin-mya="{o["origin_mya"]}" data-end-mya="{o["end_mya"]}" '
+            f'data-origin-label="{o_lbl}" data-end-label="{e_lbl}" '
             f'data-wiki="{html.escape(wiki_url)}" data-extract="{ext_esc}" data-cx="{cx:.1f}" data-cy="{cy:.1f}">\n'
-            f'      <title>{name_esc} ({sci_esc}) — Click to read on Wikipedia</title>\n'
+            f'      <title>{name_esc} ({sci_esc}) · {o_lbl} → {e_lbl} — Click for Wikipedia</title>\n'
             f'      <circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r+6:.1f}" fill="#ffffff" filter="url(#medallion-shadow)"/>\n'
             f'      <image href="{data_uri}" x="{cx-r:.1f}" y="{cy-r:.1f}" width="{r*2:.1f}" height="{r*2:.1f}" '
             f'preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-{oid})"/>\n'
@@ -515,40 +532,63 @@ def build_svg():
         )
     parts.append('  </g>\n')
 
-    # Layer 4: Domain & Era Header Boxes (Computera, Eukarya, Archaea, Bacteria, Origin of Life, Extinct Legend)
+    # Layer 4: Domain & Era Header Boxes (with unified hover metadata & timelines)
+    def domain_attrs(did, subtitle):
+        d = domains_map[did]
+        cx, cy = d["x"] * SCALE, d["y"] * SCALE
+        url = html.escape(d["wiki_url"])
+        name_esc = html.escape(d["name"])
+        ext_esc = html.escape(d.get("extract", ""))
+        o_lbl = html.escape(d["origin_label"])
+        e_lbl = html.escape(d["end_label"])
+        return (
+            f'class="domain-box wiki-link" href="{url}" target="_blank" rel="noopener noreferrer" '
+            f'id="node-{did}" data-id="{did}" data-kind="domain" data-name="{name_esc}" data-sci="{html.escape(subtitle)}" '
+            f'data-clade="domain" data-extinct="false" '
+            f'data-origin-mya="{d["origin_mya"]}" data-end-mya="{d["end_mya"]}" '
+            f'data-origin-label="{o_lbl}" data-end-label="{e_lbl}" '
+            f'data-wiki="{url}" data-extract="{ext_esc}" data-cx="{cx:.1f}" data-cy="{cy:.1f}"',
+            f'{name_esc} ({subtitle}) · {o_lbl} → {e_lbl} — Click for Wikipedia'
+        )
+
     parts.append('  <g id="domains-layer">')
 
     # Computera (top center)
-    parts.append(f'''    <a class="domain-box" href="https://en.wikipedia.org/wiki/History_of_computing" target="_blank" rel="noopener noreferrer">
-      <title>Computera — History of Computing (Wikipedia)</title>
+    attrs, title = domain_attrs("domain_computera", "Technological Era")
+    parts.append(f'''    <a {attrs}>
+      <title>{title}</title>
       <rect x="{352*SCALE:.1f}" y="{20*SCALE:.1f}" width="{212*SCALE:.1f}" height="{42*SCALE:.1f}" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="9" filter="url(#box-shadow)"/>
       <text class="domain-title" x="{458*SCALE:.1f}" y="{42*SCALE:.1f}" font-size="92" fill="#0f766e">Computera</text>
     </a>''')
 
     # Eukarya (bottom center)
-    parts.append(f'''    <a class="domain-box" href="https://en.wikipedia.org/wiki/Eukaryote" target="_blank" rel="noopener noreferrer">
-      <title>Eukarya — Eukaryote (Wikipedia)</title>
+    attrs, title = domain_attrs("domain_eukarya", "Domain of Life")
+    parts.append(f'''    <a {attrs}>
+      <title>{title}</title>
       <rect x="{404*SCALE:.1f}" y="{888*SCALE:.1f}" width="{164*SCALE:.1f}" height="{40*SCALE:.1f}" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="8" filter="url(#box-shadow)"/>
       <text class="domain-title" x="{486*SCALE:.1f}" y="{909*SCALE:.1f}" font-size="88" fill="#b91c1c">Eukarya</text>
     </a>''')
 
     # Archaea (bottom left-center)
-    parts.append(f'''    <a class="domain-box" href="https://en.wikipedia.org/wiki/Archaea" target="_blank" rel="noopener noreferrer">
-      <title>Archaea (Wikipedia)</title>
+    attrs, title = domain_attrs("domain_archaea", "Domain of Life")
+    parts.append(f'''    <a {attrs}>
+      <title>{title}</title>
       <rect x="{250*SCALE:.1f}" y="{932*SCALE:.1f}" width="{144*SCALE:.1f}" height="{36*SCALE:.1f}" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="8" filter="url(#box-shadow)"/>
       <text class="domain-title" x="{322*SCALE:.1f}" y="{951*SCALE:.1f}" font-size="82" fill="#0f172a">Archaea</text>
     </a>''')
 
     # Bacteria (bottom right-center)
-    parts.append(f'''    <a class="domain-box" href="https://en.wikipedia.org/wiki/Bacteria" target="_blank" rel="noopener noreferrer">
-      <title>Bacteria (Wikipedia)</title>
+    attrs, title = domain_attrs("domain_bacteria", "Domain of Life")
+    parts.append(f'''    <a {attrs}>
+      <title>{title}</title>
       <rect x="{564*SCALE:.1f}" y="{932*SCALE:.1f}" width="{156*SCALE:.1f}" height="{36*SCALE:.1f}" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="8" filter="url(#box-shadow)"/>
       <text class="domain-title" x="{642*SCALE:.1f}" y="{951*SCALE:.1f}" font-size="82" fill="#0f172a">Bacteria</text>
     </a>''')
 
     # Origin of Life (root)
-    parts.append(f'''    <a class="domain-box" href="https://en.wikipedia.org/wiki/Abiogenesis" target="_blank" rel="noopener noreferrer">
-      <title>Origin of Life — Abiogenesis (Wikipedia)</title>
+    attrs, title = domain_attrs("domain_origin", "Abiogenesis")
+    parts.append(f'''    <a {attrs}>
+      <title>{title}</title>
       <circle cx="{436*SCALE:.1f}" cy="{1018*SCALE:.1f}" r="30" fill="#1e3a8a"/>
       <text class="origin-label" x="{436*SCALE:.1f}" y="{1042*SCALE:.1f}">Origin of Life</text>
     </a>''')
