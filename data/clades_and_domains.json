@@ -27,7 +27,7 @@
     "angle": 0,
     "origin_mya": 2100,
     "end_mya": 0,
-    "origin_label": "~2.1 Ga (Paleoproterozoic)",
+    "origin_label": "~2.1 billion yrs ago (Paleoproterozoic)",
     "end_label": "Present",
     "extract": "The eukaryotes are cellular organisms of the domain Eukaryota or Eukarya, which have a distinct cell nucleus, membrane-bound organelles and complex intracellular architecture supported by a cytoskeleton. Extant eukaryotes are traditionally grouped into four kingdoms: animals,..."
   },
@@ -43,7 +43,7 @@
     "angle": 0,
     "origin_mya": 3500,
     "end_mya": 0,
-    "origin_label": "~3.5 Ga (Paleoarchean)",
+    "origin_label": "~3.5 billion yrs ago (Paleoarchean)",
     "end_label": "Present",
     "extract": "Archaea is a domain of organisms. Traditionally, Archaea included only its prokaryotic members, but has since been found to be paraphyletic, as eukaryotes are likely to have evolved from archaea. Even though the domain Archaea cladistically includes eukaryotes, the term archaea..."
   },
@@ -59,7 +59,7 @@
     "angle": 0,
     "origin_mya": 3500,
     "end_mya": 0,
-    "origin_label": "~3.5 Ga (Paleoarchean)",
+    "origin_label": "~3.5 billion yrs ago (Paleoarchean)",
     "end_label": "Present",
     "extract": "Bacteria are ubiquitous, mostly free-living organisms often consisting of one biological cell. They constitute a large domain of prokaryotic microorganisms. Typically a few micrometres in length, bacteria were among the first life forms to appear on Earth, and are present in..."
   },
@@ -75,7 +75,7 @@
     "angle": 0,
     "origin_mya": 3800,
     "end_mya": 0,
-    "origin_label": "~3.8–4.0 Ga (Hadean–Eoarchean)",
+    "origin_label": "~3.8–4.0 billion yrs ago (Hadean–Eoarchean)",
     "end_label": "Present",
     "extract": "Abiogenesis or the origin of life is the natural process by which life arises from non-living matter, such as simple organic compounds. The prevailing scientific hypothesis is that the transition from non-living to living entities on Earth was not a single event, but a process..."
   },
@@ -91,7 +91,7 @@
     "angle": -72,
     "origin_mya": 665,
     "end_mya": 0,
-    "origin_label": "~665 Ma (Cryogenian)",
+    "origin_label": "~665 million yrs ago (Cryogenian)",
     "end_label": "Present",
     "extract": "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia. Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few..."
   },
@@ -107,7 +107,7 @@
     "angle": 8,
     "origin_mya": 560,
     "end_mya": 0,
-    "origin_label": "~560 Ma (Ediacaran)",
+    "origin_label": "~560 million yrs ago (Ediacaran)",
     "end_label": "Present",
     "extract": "Bilateria is a large clade of animals characterised by bilateral symmetry during embryonic development. This means their body plans are laid around a longitudinal axis with a front and a rear end, as well as a left–right–symmetrical belly (ventral) and back (dorsal) surface...."
   },
@@ -123,7 +123,7 @@
     "angle": -68,
     "origin_mya": 540,
     "end_mya": 0,
-    "origin_label": "~540 Ma (Early Cambrian)",
+    "origin_label": "~540 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Deuterostomes are bilaterian animals of the superphylum Deuterostomia, which are typically characterized by their blastopore becoming their anus during embryonic development. Deuterostomia comprises three phyla: Chordata, Echinodermata, Hemichordata, and the extinct clade..."
   },
@@ -139,7 +139,7 @@
     "angle": -12,
     "origin_mya": 518,
     "end_mya": 0,
-    "origin_label": "~518 Ma (Cambrian)",
+    "origin_label": "~518 million yrs ago (Cambrian)",
     "end_label": "Present",
     "extract": "An echinoderm is any animal of the phylum Echinodermata, which includes starfish, brittle stars, sea urchins, sand dollars and sea cucumbers, as well as the sessile sea lilies or \"stone lilies\". While bilaterally symmetrical as larvae, as adults echinoderms are recognisable by..."
   },
@@ -155,7 +155,7 @@
     "angle": -68,
     "origin_mya": 518,
     "end_mya": 0,
-    "origin_label": "~518 Ma (Early Cambrian)",
+    "origin_label": "~518 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Vertebrates, also called craniates, are animals with a vertebral column and a cranium. The vertebral column surrounds and protects the spinal cord, while the cranium protects the brain."
   },
@@ -171,7 +171,7 @@
     "angle": -54,
     "origin_mya": 395,
     "end_mya": 0,
-    "origin_label": "~395 Ma (Middle Devonian)",
+    "origin_label": "~395 million yrs ago (Middle Devonian)",
     "end_label": "Present",
     "extract": "A tetrapod is any vertebrate animal of the clade Tetrapoda. The main diagnostic and defining trait (synapomorphy) of tetrapods is having four limbs, connected to the shoulder- and pelvic girdles, for which the group is named. As a clade, Tetrapoda is defined such that it..."
   },
@@ -187,7 +187,7 @@
     "angle": 6,
     "origin_mya": 370,
     "end_mya": 0,
-    "origin_label": "~370 Ma (Late Devonian)",
+    "origin_label": "~370 million yrs ago (Late Devonian)",
     "end_label": "Present",
     "extract": "Amphibians are ectothermic, anamniotic, four-limbed vertebrate animals that constitute the class Amphibia. In its broadest sense, it is a paraphyletic group encompassing all tetrapods, but excluding the amniotes. All extant (living) amphibians belong to the monophyletic subclass..."
   },
@@ -203,7 +203,7 @@
     "angle": -38,
     "origin_mya": 320,
     "end_mya": 0,
-    "origin_label": "~320 Ma (Carboniferous)",
+    "origin_label": "~320 million yrs ago (Carboniferous)",
     "end_label": "Present",
     "extract": "Sauropsida is a clade of amniotes, broadly equivalent to the class Reptilia, though typically used in a broader sense to also include extinct stem-group relatives of modern non-avian reptiles and birds. The most popular definition states that Sauropsida is the sibling taxon to..."
   },
@@ -219,7 +219,7 @@
     "angle": -76,
     "origin_mya": 225,
     "end_mya": 0,
-    "origin_label": "~225 Ma (Late Triassic)",
+    "origin_label": "~225 million yrs ago (Late Triassic)",
     "end_label": "Present",
     "extract": "A mammal is a vertebrate animal of the class Mammalia. Mammals are characterized by the presence of milk-producing mammary glands for feeding their young, a broad neocortex region of the brain, fur or hair, and three middle ear bones. These characteristics distinguish them from..."
   },
@@ -235,7 +235,7 @@
     "angle": -18,
     "origin_mya": 125,
     "end_mya": 0,
-    "origin_label": "~125 Ma (Early Cretaceous)",
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
     "end_label": "Present",
     "extract": "Marsupials are a diverse group of mammals belonging to the infraclass Marsupialia. They are natively found in Australasia, Wallacea, and the Americas. One of marsupials' unique features is their reproductive strategy: the young are born in a relatively undeveloped state and then..."
   },
@@ -251,7 +251,7 @@
     "angle": -82,
     "origin_mya": 160,
     "end_mya": 0,
-    "origin_label": "~160 Ma (Late Jurassic)",
+    "origin_label": "~160 million yrs ago (Late Jurassic)",
     "end_label": "Present",
     "extract": "Eutheria, also called Pan-Placentalia, is the clade consisting of placental mammals and all therian mammals that are more closely related to placentals than to marsupials. Placentalia is the only surviving taxon of eutherians, and Eutheria is often used as a synonym of..."
   },
@@ -267,7 +267,7 @@
     "angle": 34,
     "origin_mya": 42,
     "end_mya": 0,
-    "origin_label": "~42 Ma (Middle Eocene)",
+    "origin_label": "~42 million yrs ago (Middle Eocene)",
     "end_label": "Present",
     "extract": "Carnivora is an order of placental mammals specialised primarily in eating flesh, whose members are formally referred to as carnivorans. The order Carnivora is the sixth largest order of mammals, comprising at least 293 species. Carnivorans are found on every major landmass and..."
   },
@@ -283,7 +283,7 @@
     "angle": -6,
     "origin_mya": 56,
     "end_mya": 0,
-    "origin_label": "~56 Ma (Early Eocene)",
+    "origin_label": "~56 million yrs ago (Early Eocene)",
     "end_label": "Present",
     "extract": "Perissodactyla, or odd-toed ungulates, is an order of ungulates. The order includes about 17 living species divided into three families: Equidae, Rhinocerotidae (rhinoceroses), and Tapiridae (tapirs). They typically have reduced the weight-bearing toes to three or one of the..."
   },
@@ -299,7 +299,7 @@
     "angle": -76,
     "origin_mya": 65,
     "end_mya": 0,
-    "origin_label": "~65 Ma (Paleocene)",
+    "origin_label": "~65 million yrs ago (Paleocene)",
     "end_label": "Present",
     "extract": "Primates is an order of mammals, which is further divided into the strepsirrhines, which include lemurs, galagos, and lorisids; and the haplorhines, which include tarsiers and simians. Primates arose 74–63 million years ago first from small terrestrial mammals, which adapted for..."
   },
@@ -315,7 +315,7 @@
     "angle": -44,
     "origin_mya": 25,
     "end_mya": 0,
-    "origin_label": "~25 Ma (Late Oligocene)",
+    "origin_label": "~25 million yrs ago (Late Oligocene)",
     "end_label": "Present",
     "extract": "Apes, collectively Hominoidea, are a superfamily of Old World simians native to sub-Saharan Africa and Southeast Asia. They were more widespread in Africa, Asia, and Europe in prehistory, and, including humans, are found globally. Apes are more closely related to Old World..."
   },
@@ -331,7 +331,7 @@
     "angle": 4,
     "origin_mya": 550,
     "end_mya": 0,
-    "origin_label": "~550 Ma (Ediacaran)",
+    "origin_label": "~550 million yrs ago (Ediacaran)",
     "end_label": "Present",
     "extract": "Lophotrochozoa is a clade of protostome animals within the Spiralia. The taxon was established as a monophyletic group based on molecular evidence. The clade includes animals like annelids, molluscs, bryozoans, and brachiopods."
   },
@@ -347,7 +347,7 @@
     "angle": -24,
     "origin_mya": 540,
     "end_mya": 0,
-    "origin_label": "~540 Ma (Early Cambrian)",
+    "origin_label": "~540 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Mollusca is a phylum of protostomic invertebrate animals, whose members are known as molluscs or mollusks. 89,857 extant species of molluscs are recognized with estimates ranging over 251,000 species, making it the second-largest animal phylum after Arthropoda. The number of..."
   },
@@ -363,7 +363,7 @@
     "angle": -12,
     "origin_mya": 530,
     "end_mya": 0,
-    "origin_label": "~530 Ma (Early Cambrian)",
+    "origin_label": "~530 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Gastropods are a vast and diverse group of invertebrates within the phylum Mollusca, comprising the animals commonly known as snails and slugs. With an estimated 65,000 to 80,000 living species, they form the second-largest animal class after the insects. The fossil record of..."
   },
@@ -379,7 +379,7 @@
     "angle": -52,
     "origin_mya": 530,
     "end_mya": 0,
-    "origin_label": "~530 Ma (Early Cambrian)",
+    "origin_label": "~530 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "A cephalopod is any member of the molluscan class Cephalopoda such as a squid, octopus, cuttlefish, or nautilus. These exclusively marine animals are characterized by bilateral body symmetry, a prominent head, and a set of arms or tentacles modified from the primitive molluscan..."
   },
@@ -395,7 +395,7 @@
     "angle": 68,
     "origin_mya": 520,
     "end_mya": 0,
-    "origin_label": "~520 Ma (Early Cambrian)",
+    "origin_label": "~520 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Bivalvia or bivalves, in previous centuries referred to as the Lamellibranchiata and Pelecypoda, is a class of aquatic molluscs that have laterally compressed soft bodies enclosed by a calcified exoskeleton consisting of a hinged pair of half-shells known as valves. As a group,..."
   },
@@ -411,7 +411,7 @@
     "angle": 42,
     "origin_mya": 480,
     "end_mya": 0,
-    "origin_label": "~480 Ma (Early Ordovician)",
+    "origin_label": "~480 million yrs ago (Early Ordovician)",
     "end_label": "Present",
     "extract": "The Bryozoa are a phylum of simple, aquatic invertebrate animals, nearly all living in sedentary colonies. Typically about 0.5 millimetres long, they have a special feeding structure called a lophophore, a \"crown\" of tentacles used for filter feeding. The bryozoa are classified..."
   },
@@ -427,7 +427,7 @@
     "angle": 48,
     "origin_mya": 518,
     "end_mya": 0,
-    "origin_label": "~518 Ma (Early Cambrian)",
+    "origin_label": "~518 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Annelids, also known as segmented worms, are animals that comprise the phylum Annelida. The phylum contains over 22,000 extant species, including ragworms, earthworms, and leeches. The species exist in and have adapted to various ecologies – some in marine environments as..."
   },
@@ -443,7 +443,7 @@
     "angle": 58,
     "origin_mya": 530,
     "end_mya": 0,
-    "origin_label": "~530 Ma (Early Cambrian)",
+    "origin_label": "~530 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Brachiopods, phylum Brachiopoda, are a phylum of animals that have hard \"valves\" (shells) on the upper and lower surfaces, unlike the left and right arrangement in bivalve molluscs. Brachiopod valves are hinged at the rear end, while the front can be opened for feeding or closed..."
   },
@@ -459,7 +459,7 @@
     "angle": 48,
     "origin_mya": 550,
     "end_mya": 0,
-    "origin_label": "~550 Ma (Ediacaran)",
+    "origin_label": "~550 million yrs ago (Ediacaran)",
     "end_label": "Present",
     "extract": "Ecdysozoa is a group of protostome animals, including Arthropoda, Nematoda, and several smaller phyla. The grouping of these animal phyla into a single clade was first proposed by Eernisse et al. (1992) based on a phylogenetic analysis of 141 morphological characters of..."
   },
@@ -475,7 +475,7 @@
     "angle": -76,
     "origin_mya": 539,
     "end_mya": 0,
-    "origin_label": "~539 Ma (Early Cambrian)",
+    "origin_label": "~539 million yrs ago (Early Cambrian)",
     "end_label": "Present",
     "extract": "Arthropods are invertebrates in the phylum Arthropoda. They possess an exoskeleton with a cuticle made of chitin, often mineralised with calcium carbonate, a body with differentiated (metameric) segments, and paired jointed appendages. In order to keep growing, they must go..."
   },
@@ -491,7 +491,7 @@
     "angle": -12,
     "origin_mya": 428,
     "end_mya": 0,
-    "origin_label": "~428 Ma (Silurian)",
+    "origin_label": "~428 million yrs ago (Silurian)",
     "end_label": "Present",
     "extract": "Myriapods are the members of subphylum Myriapoda, containing arthropods such as millipedes and centipedes. The group contains about 13,000 species, all of them terrestrial."
   },
@@ -507,7 +507,7 @@
     "angle": -44,
     "origin_mya": 508,
     "end_mya": 0,
-    "origin_label": "~508 Ma (Middle Cambrian)",
+    "origin_label": "~508 million yrs ago (Middle Cambrian)",
     "end_label": "Present",
     "extract": "The subphylum Chelicerata constitutes one of the two major living subdivisions of the phylum Arthropoda, alongside Mandibulata. Chelicerates include the sea spiders, horseshoe crabs, and arachnids, as well as a number of extinct lineages, such as the eurypterids and..."
   },
@@ -523,7 +523,7 @@
     "angle": 18,
     "origin_mya": 511,
     "end_mya": 0,
-    "origin_label": "~511 Ma (Cambrian)",
+    "origin_label": "~511 million yrs ago (Cambrian)",
     "end_label": "Present",
     "extract": "Crustaceans are mandibulate arthropods that are traditionally a part of the paraphyletic subphylum Crustacea. Crustaceans are mainly aquatic, including decapods, seed shrimps, branchiopods, fish lice, krill, remipedes, isopods, barnacles, copepods, opossum shrimps, amphipods and..."
   },
@@ -539,7 +539,7 @@
     "angle": 28,
     "origin_mya": 410,
     "end_mya": 0,
-    "origin_label": "~410 Ma (Early Devonian)",
+    "origin_label": "~410 million yrs ago (Early Devonian)",
     "end_label": "Present",
     "extract": "The subphylum Hexapoda or hexapods comprises the largest clade of arthropods and includes most of the extant arthropod species. It includes the crown group class Insecta, as well as the much smaller group Entognatha, which includes three classes of wingless arthropods that were..."
   },
@@ -555,7 +555,7 @@
     "angle": -82,
     "origin_mya": 407,
     "end_mya": 0,
-    "origin_label": "~407 Ma (Early Devonian)",
+    "origin_label": "~407 million yrs ago (Early Devonian)",
     "end_label": "Present",
     "extract": "Insects are invertebrates of the class Insecta. They are the largest group within the arthropod phylum. Insects have an exoskeleton, a three-part body, three pairs of jointed legs, compound eyes, and a pair of antennae. Insects are the most diverse group of animals, with more..."
   },
@@ -571,7 +571,7 @@
     "angle": -46,
     "origin_mya": 1000,
     "end_mya": 0,
-    "origin_label": "~1.0 Ga (Tonian)",
+    "origin_label": "~1.0 billion yrs ago (Tonian)",
     "end_label": "Present",
     "extract": "A fungus is any member of the group of eukaryotic organisms that includes yeasts, molds, and mushrooms. These organisms are classified in the biological kingdom Fungi."
   },
@@ -587,7 +587,7 @@
     "angle": -6,
     "origin_mya": 1600,
     "end_mya": 0,
-    "origin_label": "~1.6 Ga (Mesoproterozoic)",
+    "origin_label": "~1.6 billion yrs ago (Mesoproterozoic)",
     "end_label": "Present",
     "extract": "Plants are the eukaryotic organisms that constitute the kingdom Plantae. They are predominantly photosynthetic or came from photosynthetic ancestors, meaning that they obtain their energy from sunlight by using the green pigment chlorophyll in their chloroplasts to produce..."
   },
@@ -603,7 +603,7 @@
     "angle": 8,
     "origin_mya": 1600,
     "end_mya": 0,
-    "origin_label": "~1.6 Ga (Mesoproterozoic)",
+    "origin_label": "~1.6 billion yrs ago (Mesoproterozoic)",
     "end_label": "Present",
     "extract": "Red algae, or Rhodophyta, make up one of the oldest and largest phyla of eukaryotic algae, containing over 7,000 recognized species within over 900 genera amidst ongoing taxonomic revisions. The majority of species (6,793) are in the class Florideophyceae, and mostly consist of..."
   },
@@ -619,7 +619,7 @@
     "angle": -82,
     "origin_mya": 470,
     "end_mya": 0,
-    "origin_label": "~470 Ma (Ordovician)",
+    "origin_label": "~470 million yrs ago (Ordovician)",
     "end_label": "Present",
     "extract": "The embryophytes are plants of the clade Embryophyta, also known as Plantae sensu strictissimo or land plants. They are complex multicellular eukaryotes with haplodiplontic life cycles. All have specialized reproductive organs called sporangia, and reproduce sexually via..."
   },
@@ -635,7 +635,7 @@
     "angle": -86,
     "origin_mya": 360,
     "end_mya": 0,
-    "origin_label": "~360 Ma (Late Devonian)",
+    "origin_label": "~360 million yrs ago (Late Devonian)",
     "end_label": "Present",
     "extract": "A seed plant or spermatophyte, also called a phanerogam or a phaenogam, is any plant that produces seeds. It is a category of embryophyte that includes most of the familiar land plants, including the flowering plants and the gymnosperms, but not ferns, mosses, or algae."
   },
@@ -651,7 +651,7 @@
     "angle": -78,
     "origin_mya": 130,
     "end_mya": 0,
-    "origin_label": "~130 Ma (Early Cretaceous)",
+    "origin_label": "~130 million yrs ago (Early Cretaceous)",
     "end_label": "Present",
     "extract": "Flowering plants are plants that bear flowers and fruits, and form the clade Angiospermae or Magnoliophyta. The term angiosperm is derived from the Greek words ἀγγεῖον and σπέρμα, meaning that the seeds are enclosed within a fruit."
   },
@@ -667,7 +667,7 @@
     "angle": 34,
     "origin_mya": 125,
     "end_mya": 0,
-    "origin_label": "~125 Ma (Early Cretaceous)",
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
     "end_label": "Present",
     "extract": "Monocotyledons, commonly referred to as monocots, are flowering plants whose seeds contain only one embryonic leaf, or cotyledon. A monocot taxon has been in use for several decades, but with various ranks and under several different names. Monocots are grouped in a clade called..."
   },
@@ -683,7 +683,7 @@
     "angle": -80,
     "origin_mya": 125,
     "end_mya": 0,
-    "origin_label": "~125 Ma (Early Cretaceous)",
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
     "end_label": "Present",
     "extract": "The eudicots or eudicotyledons are flowering plants that germinate with two seed leaves (cotyledons) hence 'true dicotyledons' grouped under the single clade of Eudicotyledoneae. Historically, authors have used the terms tricolpates or non-magnoliid dicots. The current botanical..."
   }

@@ -72,7 +72,7 @@
     "image_file": "assets/images/lion.jpg",
     "origin_mya": 1.8,
     "end_mya": 0,
-    "origin_label": "~1.8 Ma (Early Pleistocene)",
+    "origin_label": "~1.8 million yrs ago (Early Pleistocene)",
     "end_label": "Present"
   },
   {
@@ -91,7 +91,7 @@
     "image_file": "assets/images/bear.jpg",
     "origin_mya": 20,
     "end_mya": 0,
-    "origin_label": "~20 Ma (Early Miocene)",
+    "origin_label": "~20 million yrs ago (Early Miocene)",
     "end_label": "Present"
   },
   {
@@ -110,7 +110,7 @@
     "image_file": "assets/images/seal.jpg",
     "origin_mya": 23,
     "end_mya": 0,
-    "origin_label": "~23 Ma (Early Miocene)",
+    "origin_label": "~23 million yrs ago (Early Miocene)",
     "end_label": "Present"
   },
   {
@@ -129,7 +129,7 @@
     "image_file": "assets/images/horse.jpg",
     "origin_mya": 4.0,
     "end_mya": 0,
-    "origin_label": "~4 Ma (Pliocene, Equus)",
+    "origin_label": "~4 million yrs ago (Pliocene, Equus)",
     "end_label": "Present"
   },
   {
@@ -148,7 +148,7 @@
     "image_file": "assets/images/wolf.jpg",
     "origin_mya": 1.0,
     "end_mya": 0,
-    "origin_label": "~1 Ma (Pleistocene)",
+    "origin_label": "~1 million yrs ago (Pleistocene)",
     "end_label": "Present"
   },
   {
@@ -167,7 +167,7 @@
     "image_file": "assets/images/rhinoceros.jpg",
     "origin_mya": 40,
     "end_mya": 0,
-    "origin_label": "~40 Ma (Late Eocene)",
+    "origin_label": "~40 million yrs ago (Late Eocene)",
     "end_label": "Present"
   },
   {
@@ -186,7 +186,7 @@
     "image_file": "assets/images/sperm_whale.jpg",
     "origin_mya": 23,
     "end_mya": 0,
-    "origin_label": "~23 Ma (Early Miocene)",
+    "origin_label": "~23 million yrs ago (Early Miocene)",
     "end_label": "Present"
   },
   {
@@ -205,7 +205,7 @@
     "image_file": "assets/images/gemsbok.jpg",
     "origin_mya": 2.5,
     "end_mya": 0,
-    "origin_label": "~2.5 Ma (Early Pleistocene)",
+    "origin_label": "~2.5 million yrs ago (Early Pleistocene)",
     "end_label": "Present"
   },
   {
@@ -224,7 +224,7 @@
     "image_file": "assets/images/hippopotamus.jpg",
     "origin_mya": 16,
     "end_mya": 0,
-    "origin_label": "~16 Ma (Middle Miocene)",
+    "origin_label": "~16 million yrs ago (Middle Miocene)",
     "end_label": "Present"
   },
   {
@@ -243,7 +243,7 @@
     "image_file": "assets/images/camel.jpg",
     "origin_mya": 45,
     "end_mya": 0,
-    "origin_label": "~45 Ma (Middle Eocene, Camelidae)",
+    "origin_label": "~45 million yrs ago (Middle Eocene, Camelidae)",
     "end_label": "Present"
   },
   {
@@ -262,7 +262,7 @@
     "image_file": "assets/images/elephant.jpg",
     "origin_mya": 7,
     "end_mya": 0,
-    "origin_label": "~7 Ma (Late Miocene, Loxodonta)",
+    "origin_label": "~7 million yrs ago (Late Miocene, Loxodonta)",
     "end_label": "Present"
   },
   {
@@ -281,7 +281,7 @@
     "image_file": "assets/images/aardvark.jpg",
     "origin_mya": 20,
     "end_mya": 0,
-    "origin_label": "~20 Ma (Early Miocene)",
+    "origin_label": "~20 million yrs ago (Early Miocene)",
     "end_label": "Present"
   },
   {
@@ -300,7 +300,7 @@
     "image_file": "assets/images/dugong.jpg",
     "origin_mya": 23,
     "end_mya": 0,
-    "origin_label": "~23 Ma (Early Miocene)",
+    "origin_label": "~23 million yrs ago (Early Miocene)",
     "end_label": "Present"
   },
   {
@@ -319,7 +319,7 @@
     "image_file": "assets/images/bat.jpg",
     "origin_mya": 52,
     "end_mya": 0,
-    "origin_label": "~52 Ma (Early Eocene)",
+    "origin_label": "~52 million yrs ago (Early Eocene)",
     "end_label": "Present"
   },
   {
@@ -338,7 +338,7 @@
     "image_file": "assets/images/hedgehog.jpg",
     "origin_mya": 15,
     "end_mya": 0,
-    "origin_label": "~15 Ma (Middle Miocene)",
+    "origin_label": "~15 million yrs ago (Middle Miocene)",
     "end_label": "Present"
   },
   {
@@ -357,7 +357,7 @@
     "image_file": "assets/images/shrew.jpg",
     "origin_mya": 38,
     "end_mya": 0,
-    "origin_label": "~38 Ma (Late Eocene)",
+    "origin_label": "~38 million yrs ago (Late Eocene)",
     "end_label": "Present"
   },
   {
@@ -376,7 +376,7 @@
     "image_file": "assets/images/mole.jpg",
     "origin_mya": 34,
     "end_mya": 0,
-    "origin_label": "~34 Ma (Early Oligocene)",
+    "origin_label": "~34 million yrs ago (Early Oligocene)",
     "end_label": "Present"
   },
   {
@@ -395,7 +395,7 @@
     "image_file": "assets/images/ring_tailed_lemur.jpg",
     "origin_mya": 10,
     "end_mya": 0,
-    "origin_label": "~10 Ma (Late Miocene, Lemuridae)",
+    "origin_label": "~10 million yrs ago (Late Miocene, Lemuridae)",
     "end_label": "Present"
   },
   {
@@ -414,7 +414,7 @@
     "image_file": "assets/images/golden_lion_tamarin.jpg",
     "origin_mya": 15,
     "end_mya": 0,
-    "origin_label": "~15 Ma (Middle Miocene, Callitrichidae)",
+    "origin_label": "~15 million yrs ago (Middle Miocene, Callitrichidae)",
     "end_label": "Present"
   },
   {
@@ -433,7 +433,7 @@
     "image_file": "assets/images/chimpanzee.jpg",
     "origin_mya": 6,
     "end_mya": 0,
-    "origin_label": "~6 Ma (Late Miocene, Pan split)",
+    "origin_label": "~6 million yrs ago (Late Miocene, Pan split)",
     "end_label": "Present"
   },
   {
@@ -452,7 +452,7 @@
     "image_file": "assets/images/human.jpg",
     "origin_mya": 0.3,
     "end_mya": 0,
-    "origin_label": "~300 ka (Middle Pleistocene)",
+    "origin_label": "~300 thousand yrs ago (Middle Pleistocene)",
     "end_label": "Present"
   },
   {
@@ -471,7 +471,7 @@
     "image_file": "assets/images/tree_shrew.jpg",
     "origin_mya": 34,
     "end_mya": 0,
-    "origin_label": "~34 Ma (Oligocene)",
+    "origin_label": "~34 million yrs ago (Oligocene)",
     "end_label": "Present"
   },
   {
@@ -490,7 +490,7 @@
     "image_file": "assets/images/varying_hare.jpg",
     "origin_mya": 2.5,
     "end_mya": 0,
-    "origin_label": "~2.5 Ma (Pleistocene, Lepus)",
+    "origin_label": "~2.5 million yrs ago (Pleistocene, Lepus)",
     "end_label": "Present"
   },
   {
@@ -509,7 +509,7 @@
     "image_file": "assets/images/rat.jpg",
     "origin_mya": 2.6,
     "end_mya": 0,
-    "origin_label": "~2.6 Ma (Pliocene–Pleistocene, Rattus)",
+    "origin_label": "~2.6 million yrs ago (Pliocene–Pleistocene, Rattus)",
     "end_label": "Present"
   },
   {
@@ -528,7 +528,7 @@
     "image_file": "assets/images/koala.jpg",
     "origin_mya": 25,
     "end_mya": 0,
-    "origin_label": "~25 Ma (Late Oligocene)",
+    "origin_label": "~25 million yrs ago (Late Oligocene)",
     "end_label": "Present"
   },
   {
@@ -547,7 +547,7 @@
     "image_file": "assets/images/kangaroo.jpg",
     "origin_mya": 12,
     "end_mya": 0,
-    "origin_label": "~12 Ma (Middle Miocene)",
+    "origin_label": "~12 million yrs ago (Middle Miocene)",
     "end_label": "Present"
   },
   {
@@ -566,7 +566,7 @@
     "image_file": "assets/images/platypus.jpg",
     "origin_mya": 110,
     "end_mya": 0,
-    "origin_label": "~110 Ma (Early Cretaceous, Monotremes)",
+    "origin_label": "~110 million yrs ago (Early Cretaceous, Monotremes)",
     "end_label": "Present"
   },
   {
@@ -585,7 +585,7 @@
     "image_file": "assets/images/bearded_vulture.jpg",
     "origin_mya": 5,
     "end_mya": 0,
-    "origin_label": "~5 Ma (Pliocene)",
+    "origin_label": "~5 million yrs ago (Pliocene)",
     "end_label": "Present"
   },
   {
@@ -604,7 +604,7 @@
     "image_file": "assets/images/lesser_flamingo.jpg",
     "origin_mya": 30,
     "end_mya": 0,
-    "origin_label": "~30 Ma (Oligocene, Flamingos)",
+    "origin_label": "~30 million yrs ago (Oligocene, Flamingos)",
     "end_label": "Present"
   },
   {
@@ -623,7 +623,7 @@
     "image_file": "assets/images/ostrich.jpg",
     "origin_mya": 20,
     "end_mya": 0,
-    "origin_label": "~20 Ma (Early Miocene, Struthio)",
+    "origin_label": "~20 million yrs ago (Early Miocene, Struthio)",
     "end_label": "Present"
   },
   {
@@ -642,7 +642,7 @@
     "image_file": "assets/images/shoveler_duck.jpg",
     "origin_mya": 5,
     "end_mya": 0,
-    "origin_label": "~5 Ma (Pliocene, Anatidae)",
+    "origin_label": "~5 million yrs ago (Pliocene, Anatidae)",
     "end_label": "Present"
   },
   {
@@ -661,7 +661,7 @@
     "image_file": "assets/images/toucan.jpg",
     "origin_mya": 20,
     "end_mya": 0,
-    "origin_label": "~20 Ma (Early Miocene)",
+    "origin_label": "~20 million yrs ago (Early Miocene)",
     "end_label": "Present"
   },
   {
@@ -680,7 +680,7 @@
     "image_file": "assets/images/king_penguin.jpg",
     "origin_mya": 60,
     "end_mya": 0,
-    "origin_label": "~60 Ma (Paleocene, Penguins)",
+    "origin_label": "~60 million yrs ago (Paleocene, Penguins)",
     "end_label": "Present"
   },
   {
@@ -699,8 +699,8 @@
     "image_file": "assets/images/sinornis.jpg",
     "origin_mya": 125,
     "end_mya": 120,
-    "origin_label": "~125 Ma (Early Cretaceous)",
-    "end_label": "~120 Ma (Early Cretaceous)"
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
+    "end_label": "~120 million yrs ago (Early Cretaceous)"
   },
   {
     "id": "iguana",
@@ -718,7 +718,7 @@
     "image_file": "assets/images/iguana.jpg",
     "origin_mya": 35,
     "end_mya": 0,
-    "origin_label": "~35 Ma (Late Eocene)",
+    "origin_label": "~35 million yrs ago (Late Eocene)",
     "end_label": "Present"
   },
   {
@@ -737,7 +737,7 @@
     "image_file": "assets/images/eastern_coral_snake.jpg",
     "origin_mya": 25,
     "end_mya": 0,
-    "origin_label": "~25 Ma (Oligocene, Elapidae)",
+    "origin_label": "~25 million yrs ago (Oligocene, Elapidae)",
     "end_label": "Present"
   },
   {
@@ -756,8 +756,8 @@
     "image_file": "assets/images/tyrannosaurus.jpg",
     "origin_mya": 68,
     "end_mya": 66,
-    "origin_label": "~68 Ma (Late Cretaceous)",
-    "end_label": "~66 Ma (End-Cretaceous)"
+    "origin_label": "~68 million yrs ago (Late Cretaceous)",
+    "end_label": "~66 million yrs ago (End-Cretaceous)"
   },
   {
     "id": "tuatara",
@@ -775,7 +775,7 @@
     "image_file": "assets/images/tuatara.jpg",
     "origin_mya": 240,
     "end_mya": 0,
-    "origin_label": "~240 Ma (Middle Triassic, Rhynchocephalia)",
+    "origin_label": "~240 million yrs ago (Middle Triassic, Rhynchocephalia)",
     "end_label": "Present"
   },
   {
@@ -794,7 +794,7 @@
     "image_file": "assets/images/mugger_crocodile.jpg",
     "origin_mya": 5,
     "end_mya": 0,
-    "origin_label": "~5 Ma (Pliocene, Crocodylus)",
+    "origin_label": "~5 million yrs ago (Pliocene, Crocodylus)",
     "end_label": "Present"
   },
   {
@@ -813,8 +813,8 @@
     "image_file": "assets/images/wuerhosaurus.jpg",
     "origin_mya": 135,
     "end_mya": 112,
-    "origin_label": "~135 Ma (Early Cretaceous)",
-    "end_label": "~112 Ma (Early Cretaceous)"
+    "origin_label": "~135 million yrs ago (Early Cretaceous)",
+    "end_label": "~112 million yrs ago (Early Cretaceous)"
   },
   {
     "id": "camarasaurus",
@@ -832,8 +832,8 @@
     "image_file": "assets/images/camarasaurus.jpg",
     "origin_mya": 155,
     "end_mya": 145,
-    "origin_label": "~155 Ma (Late Jurassic)",
-    "end_label": "~145 Ma (Late Jurassic)"
+    "origin_label": "~155 million yrs ago (Late Jurassic)",
+    "end_label": "~145 million yrs ago (Late Jurassic)"
   },
   {
     "id": "star_tortoise",
@@ -851,7 +851,7 @@
     "image_file": "assets/images/star_tortoise.jpg",
     "origin_mya": 55,
     "end_mya": 0,
-    "origin_label": "~55 Ma (Early Eocene, Testudinidae)",
+    "origin_label": "~55 million yrs ago (Early Eocene, Testudinidae)",
     "end_label": "Present"
   },
   {
@@ -870,7 +870,7 @@
     "image_file": "assets/images/apodan.jpg",
     "origin_mya": 220,
     "end_mya": 0,
-    "origin_label": "~220 Ma (Late Triassic, Caecilians)",
+    "origin_label": "~220 million yrs ago (Late Triassic, Caecilians)",
     "end_label": "Present"
   },
   {
@@ -889,7 +889,7 @@
     "image_file": "assets/images/newt.jpg",
     "origin_mya": 65,
     "end_mya": 0,
-    "origin_label": "~65 Ma (Paleocene, Salamandridae)",
+    "origin_label": "~65 million yrs ago (Paleocene, Salamandridae)",
     "end_label": "Present"
   },
   {
@@ -908,7 +908,7 @@
     "image_file": "assets/images/arrow_poison_frog.jpg",
     "origin_mya": 40,
     "end_mya": 0,
-    "origin_label": "~40 Ma (Eocene, Dendrobatidae)",
+    "origin_label": "~40 million yrs ago (Eocene, Dendrobatidae)",
     "end_label": "Present"
   },
   {
@@ -927,8 +927,8 @@
     "image_file": "assets/images/tiktaalik.jpg",
     "origin_mya": 375,
     "end_mya": 375,
-    "origin_label": "~375 Ma (Late Devonian)",
-    "end_label": "~375 Ma (Late Devonian)"
+    "origin_label": "~375 million yrs ago (Late Devonian)",
+    "end_label": "~375 million yrs ago (Late Devonian)"
   },
   {
     "id": "acanthostega",
@@ -946,8 +946,8 @@
     "image_file": "assets/images/acanthostega.jpg",
     "origin_mya": 365,
     "end_mya": 365,
-    "origin_label": "~365 Ma (Late Devonian)",
-    "end_label": "~365 Ma (Late Devonian)"
+    "origin_label": "~365 million yrs ago (Late Devonian)",
+    "end_label": "~365 million yrs ago (Late Devonian)"
   },
   {
     "id": "eusthenopteron",
@@ -965,8 +965,8 @@
     "image_file": "assets/images/eusthenopteron.jpg",
     "origin_mya": 385,
     "end_mya": 375,
-    "origin_label": "~385 Ma (Late Devonian)",
-    "end_label": "~375 Ma (Late Devonian)"
+    "origin_label": "~385 million yrs ago (Late Devonian)",
+    "end_label": "~375 million yrs ago (Late Devonian)"
   },
   {
     "id": "lungfish",
@@ -984,7 +984,7 @@
     "image_file": "assets/images/lungfish.jpg",
     "origin_mya": 410,
     "end_mya": 0,
-    "origin_label": "~410 Ma (Early Devonian)",
+    "origin_label": "~410 million yrs ago (Early Devonian)",
     "end_label": "Present"
   },
   {
@@ -1003,7 +1003,7 @@
     "image_file": "assets/images/coelacanth.jpg",
     "origin_mya": 410,
     "end_mya": 0,
-    "origin_label": "~410 Ma (Early Devonian)",
+    "origin_label": "~410 million yrs ago (Early Devonian)",
     "end_label": "Present"
   },
   {
@@ -1022,7 +1022,7 @@
     "image_file": "assets/images/rainbow_trout.jpg",
     "origin_mya": 15,
     "end_mya": 0,
-    "origin_label": "~15 Ma (Miocene, Oncorhynchus)",
+    "origin_label": "~15 million yrs ago (Miocene, Oncorhynchus)",
     "end_label": "Present"
   },
   {
@@ -1041,7 +1041,7 @@
     "image_file": "assets/images/clownfish.jpg",
     "origin_mya": 12,
     "end_mya": 0,
-    "origin_label": "~12 Ma (Middle Miocene)",
+    "origin_label": "~12 million yrs ago (Middle Miocene)",
     "end_label": "Present"
   },
   {
@@ -1060,7 +1060,7 @@
     "image_file": "assets/images/paddlefish.jpg",
     "origin_mya": 125,
     "end_mya": 0,
-    "origin_label": "~125 Ma (Early Cretaceous)",
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -1079,7 +1079,7 @@
     "image_file": "assets/images/sturgeon.jpg",
     "origin_mya": 200,
     "end_mya": 0,
-    "origin_label": "~200 Ma (Early Jurassic)",
+    "origin_label": "~200 million yrs ago (Early Jurassic)",
     "end_label": "Present"
   },
   {
@@ -1098,7 +1098,7 @@
     "image_file": "assets/images/skate.jpg",
     "origin_mya": 150,
     "end_mya": 0,
-    "origin_label": "~150 Ma (Late Jurassic)",
+    "origin_label": "~150 million yrs ago (Late Jurassic)",
     "end_label": "Present"
   },
   {
@@ -1117,7 +1117,7 @@
     "image_file": "assets/images/whitetip_shark.jpg",
     "origin_mya": 16,
     "end_mya": 0,
-    "origin_label": "~16 Ma (Miocene, Carcharhinus)",
+    "origin_label": "~16 million yrs ago (Miocene, Carcharhinus)",
     "end_label": "Present"
   },
   {
@@ -1136,8 +1136,8 @@
     "image_file": "assets/images/dunkleosteus.jpg",
     "origin_mya": 382,
     "end_mya": 358,
-    "origin_label": "~382 Ma (Late Devonian)",
-    "end_label": "~358 Ma (End-Devonian)"
+    "origin_label": "~382 million yrs ago (Late Devonian)",
+    "end_label": "~358 million yrs ago (End-Devonian)"
   },
   {
     "id": "pteraspis",
@@ -1155,8 +1155,8 @@
     "image_file": "assets/images/pteraspis.jpg",
     "origin_mya": 419,
     "end_mya": 407,
-    "origin_label": "~419 Ma (Early Devonian)",
-    "end_label": "~407 Ma (Early Devonian)"
+    "origin_label": "~419 million yrs ago (Early Devonian)",
+    "end_label": "~407 million yrs ago (Early Devonian)"
   },
   {
     "id": "cephalaspis",
@@ -1174,8 +1174,8 @@
     "image_file": "assets/images/cephalaspis.jpg",
     "origin_mya": 415,
     "end_mya": 398,
-    "origin_label": "~415 Ma (Early Devonian)",
-    "end_label": "~398 Ma (Early Devonian)"
+    "origin_label": "~415 million yrs ago (Early Devonian)",
+    "end_label": "~398 million yrs ago (Early Devonian)"
   },
   {
     "id": "lamprey",
@@ -1193,7 +1193,7 @@
     "image_file": "assets/images/lamprey.jpg",
     "origin_mya": 360,
     "end_mya": 0,
-    "origin_label": "~360 Ma (Late Devonian)",
+    "origin_label": "~360 million yrs ago (Late Devonian)",
     "end_label": "Present"
   },
   {
@@ -1212,7 +1212,7 @@
     "image_file": "assets/images/lancelet.jpg",
     "origin_mya": 525,
     "end_mya": 0,
-    "origin_label": "~525 Ma (Early Cambrian)",
+    "origin_label": "~525 million yrs ago (Early Cambrian)",
     "end_label": "Present"
   },
   {
@@ -1231,7 +1231,7 @@
     "image_file": "assets/images/larvacean.jpg",
     "origin_mya": 505,
     "end_mya": 0,
-    "origin_label": "~505 Ma (Middle Cambrian, Tunicates)",
+    "origin_label": "~505 million yrs ago (Middle Cambrian, Tunicates)",
     "end_label": "Present"
   },
   {
@@ -1250,7 +1250,7 @@
     "image_file": "assets/images/sea_squirt.jpg",
     "origin_mya": 518,
     "end_mya": 0,
-    "origin_label": "~518 Ma (Early Cambrian, Tunicates)",
+    "origin_label": "~518 million yrs ago (Early Cambrian, Tunicates)",
     "end_label": "Present"
   },
   {
@@ -1269,7 +1269,7 @@
     "image_file": "assets/images/sea_urchin.jpg",
     "origin_mya": 450,
     "end_mya": 0,
-    "origin_label": "~450 Ma (Late Ordovician)",
+    "origin_label": "~450 million yrs ago (Late Ordovician)",
     "end_label": "Present"
   },
   {
@@ -1288,7 +1288,7 @@
     "image_file": "assets/images/sea_cucumber.jpg",
     "origin_mya": 450,
     "end_mya": 0,
-    "origin_label": "~450 Ma (Late Ordovician)",
+    "origin_label": "~450 million yrs ago (Late Ordovician)",
     "end_label": "Present"
   },
   {
@@ -1307,7 +1307,7 @@
     "image_file": "assets/images/brittlestar.jpg",
     "origin_mya": 480,
     "end_mya": 0,
-    "origin_label": "~480 Ma (Early Ordovician)",
+    "origin_label": "~480 million yrs ago (Early Ordovician)",
     "end_label": "Present"
   },
   {
@@ -1326,7 +1326,7 @@
     "image_file": "assets/images/crinoid.jpg",
     "origin_mya": 485,
     "end_mya": 0,
-    "origin_label": "~485 Ma (Early Ordovician)",
+    "origin_label": "~485 million yrs ago (Early Ordovician)",
     "end_label": "Present"
   },
   {
@@ -1345,7 +1345,7 @@
     "image_file": "assets/images/starfish.jpg",
     "origin_mya": 480,
     "end_mya": 0,
-    "origin_label": "~480 Ma (Early Ordovician)",
+    "origin_label": "~480 million yrs ago (Early Ordovician)",
     "end_label": "Present"
   },
   {
@@ -1364,7 +1364,7 @@
     "image_file": "assets/images/fly.jpg",
     "origin_mya": 240,
     "end_mya": 0,
-    "origin_label": "~240 Ma (Middle Triassic, Diptera)",
+    "origin_label": "~240 million yrs ago (Middle Triassic, Diptera)",
     "end_label": "Present"
   },
   {
@@ -1383,7 +1383,7 @@
     "image_file": "assets/images/cricket.jpg",
     "origin_mya": 250,
     "end_mya": 0,
-    "origin_label": "~250 Ma (Early Triassic)",
+    "origin_label": "~250 million yrs ago (Early Triassic)",
     "end_label": "Present"
   },
   {
@@ -1402,7 +1402,7 @@
     "image_file": "assets/images/cockroach.jpg",
     "origin_mya": 320,
     "end_mya": 0,
-    "origin_label": "~320 Ma (Carboniferous, Blattodea)",
+    "origin_label": "~320 million yrs ago (Carboniferous, Blattodea)",
     "end_label": "Present"
   },
   {
@@ -1421,7 +1421,7 @@
     "image_file": "assets/images/butterfly.jpg",
     "origin_mya": 100,
     "end_mya": 0,
-    "origin_label": "~100 Ma (Mid-Cretaceous)",
+    "origin_label": "~100 million yrs ago (Mid-Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -1440,7 +1440,7 @@
     "image_file": "assets/images/bee.jpg",
     "origin_mya": 120,
     "end_mya": 0,
-    "origin_label": "~120 Ma (Early Cretaceous)",
+    "origin_label": "~120 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -1459,7 +1459,7 @@
     "image_file": "assets/images/dragonfly.jpg",
     "origin_mya": 300,
     "end_mya": 0,
-    "origin_label": "~300 Ma (Late Carboniferous, Odonata)",
+    "origin_label": "~300 million yrs ago (Late Carboniferous, Odonata)",
     "end_label": "Present"
   },
   {
@@ -1478,7 +1478,7 @@
     "image_file": "assets/images/ladybird.jpg",
     "origin_mya": 125,
     "end_mya": 0,
-    "origin_label": "~125 Ma (Early Cretaceous)",
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -1497,7 +1497,7 @@
     "image_file": "assets/images/ant.jpg",
     "origin_mya": 140,
     "end_mya": 0,
-    "origin_label": "~140 Ma (Early Cretaceous)",
+    "origin_label": "~140 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -1516,7 +1516,7 @@
     "image_file": "assets/images/silverfish.jpg",
     "origin_mya": 400,
     "end_mya": 0,
-    "origin_label": "~400 Ma (Early Devonian, Zygentoma)",
+    "origin_label": "~400 million yrs ago (Early Devonian, Zygentoma)",
     "end_label": "Present"
   },
   {
@@ -1535,7 +1535,7 @@
     "image_file": "assets/images/crab.jpg",
     "origin_mya": 200,
     "end_mya": 0,
-    "origin_label": "~200 Ma (Early Jurassic)",
+    "origin_label": "~200 million yrs ago (Early Jurassic)",
     "end_label": "Present"
   },
   {
@@ -1554,7 +1554,7 @@
     "image_file": "assets/images/shrimp.jpg",
     "origin_mya": 200,
     "end_mya": 0,
-    "origin_label": "~200 Ma (Early Jurassic)",
+    "origin_label": "~200 million yrs ago (Early Jurassic)",
     "end_label": "Present"
   },
   {
@@ -1573,7 +1573,7 @@
     "image_file": "assets/images/scorpion.jpg",
     "origin_mya": 435,
     "end_mya": 0,
-    "origin_label": "~435 Ma (Early Silurian)",
+    "origin_label": "~435 million yrs ago (Early Silurian)",
     "end_label": "Present"
   },
   {
@@ -1592,7 +1592,7 @@
     "image_file": "assets/images/spider.jpg",
     "origin_mya": 386,
     "end_mya": 0,
-    "origin_label": "~386 Ma (Middle Devonian)",
+    "origin_label": "~386 million yrs ago (Middle Devonian)",
     "end_label": "Present"
   },
   {
@@ -1611,7 +1611,7 @@
     "image_file": "assets/images/harvestman.jpg",
     "origin_mya": 410,
     "end_mya": 0,
-    "origin_label": "~410 Ma (Early Devonian)",
+    "origin_label": "~410 million yrs ago (Early Devonian)",
     "end_label": "Present"
   },
   {
@@ -1630,7 +1630,7 @@
     "image_file": "assets/images/red_velvet_mite.jpg",
     "origin_mya": 410,
     "end_mya": 0,
-    "origin_label": "~410 Ma (Early Devonian, Acari)",
+    "origin_label": "~410 million yrs ago (Early Devonian, Acari)",
     "end_label": "Present"
   },
   {
@@ -1649,7 +1649,7 @@
     "image_file": "assets/images/flat_millipede.jpg",
     "origin_mya": 428,
     "end_mya": 0,
-    "origin_label": "~428 Ma (Middle Silurian, Millipedes)",
+    "origin_label": "~428 million yrs ago (Middle Silurian, Millipedes)",
     "end_label": "Present"
   },
   {
@@ -1668,7 +1668,7 @@
     "image_file": "assets/images/centipede.jpg",
     "origin_mya": 418,
     "end_mya": 0,
-    "origin_label": "~418 Ma (Late Silurian)",
+    "origin_label": "~418 million yrs ago (Late Silurian)",
     "end_label": "Present"
   },
   {
@@ -1687,8 +1687,8 @@
     "image_file": "assets/images/trilobite.jpg",
     "origin_mya": 521,
     "end_mya": 252,
-    "origin_label": "~521 Ma (Early Cambrian)",
-    "end_label": "~252 Ma (End-Permian)"
+    "origin_label": "~521 million yrs ago (Early Cambrian)",
+    "end_label": "~252 million yrs ago (End-Permian)"
   },
   {
     "id": "velvetworm",
@@ -1706,7 +1706,7 @@
     "image_file": "assets/images/velvetworm.jpg",
     "origin_mya": 520,
     "end_mya": 0,
-    "origin_label": "~520 Ma (Early Cambrian)",
+    "origin_label": "~520 million yrs ago (Early Cambrian)",
     "end_label": "Present"
   },
   {
@@ -1725,7 +1725,7 @@
     "image_file": "assets/images/nematode.jpg",
     "origin_mya": 400,
     "end_mya": 0,
-    "origin_label": "~400 Ma (Early Devonian, fossil record)",
+    "origin_label": "~400 million yrs ago (Early Devonian, fossil record)",
     "end_label": "Present"
   },
   {
@@ -1744,7 +1744,7 @@
     "image_file": "assets/images/priapulid.jpg",
     "origin_mya": 535,
     "end_mya": 0,
-    "origin_label": "~535 Ma (Early Cambrian)",
+    "origin_label": "~535 million yrs ago (Early Cambrian)",
     "end_label": "Present"
   },
   {
@@ -1763,7 +1763,7 @@
     "image_file": "assets/images/lampshell.jpg",
     "origin_mya": 518,
     "end_mya": 0,
-    "origin_label": "~518 Ma (Early Cambrian, Lingulida)",
+    "origin_label": "~518 million yrs ago (Early Cambrian, Lingulida)",
     "end_label": "Present"
   },
   {
@@ -1782,7 +1782,7 @@
     "image_file": "assets/images/ragworm.jpg",
     "origin_mya": 505,
     "end_mya": 0,
-    "origin_label": "~505 Ma (Middle Cambrian, Polychaetes)",
+    "origin_label": "~505 million yrs ago (Middle Cambrian, Polychaetes)",
     "end_label": "Present"
   },
   {
@@ -1801,8 +1801,8 @@
     "image_file": "assets/images/gigantoproductus.jpg",
     "origin_mya": 346,
     "end_mya": 326,
-    "origin_label": "~346 Ma (Early Carboniferous)",
-    "end_label": "~326 Ma (Carboniferous)"
+    "origin_label": "~346 million yrs ago (Early Carboniferous)",
+    "end_label": "~326 million yrs ago (Carboniferous)"
   },
   {
     "id": "earthworm",
@@ -1820,7 +1820,7 @@
     "image_file": "assets/images/earthworm.jpg",
     "origin_mya": 200,
     "end_mya": 0,
-    "origin_label": "~200 Ma (Early Jurassic, Oligochaeta)",
+    "origin_label": "~200 million yrs ago (Early Jurassic, Oligochaeta)",
     "end_label": "Present"
   },
   {
@@ -1839,7 +1839,7 @@
     "image_file": "assets/images/peanut_worm.jpg",
     "origin_mya": 520,
     "end_mya": 0,
-    "origin_label": "~520 Ma (Early Cambrian)",
+    "origin_label": "~520 million yrs ago (Early Cambrian)",
     "end_label": "Present"
   },
   {
@@ -1858,7 +1858,7 @@
     "image_file": "assets/images/horseshoe_worm.jpg",
     "origin_mya": 518,
     "end_mya": 0,
-    "origin_label": "~518 Ma (Early Cambrian)",
+    "origin_label": "~518 million yrs ago (Early Cambrian)",
     "end_label": "Present"
   },
   {
@@ -1877,7 +1877,7 @@
     "image_file": "assets/images/banded_snail.jpg",
     "origin_mya": 66,
     "end_mya": 0,
-    "origin_label": "~66 Ma (Paleogene, Helicidae)",
+    "origin_label": "~66 million yrs ago (Paleogene, Helicidae)",
     "end_label": "Present"
   },
   {
@@ -1896,7 +1896,7 @@
     "image_file": "assets/images/whelk.jpg",
     "origin_mya": 115,
     "end_mya": 0,
-    "origin_label": "~115 Ma (Early Cretaceous)",
+    "origin_label": "~115 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -1915,7 +1915,7 @@
     "image_file": "assets/images/nudibranch.jpg",
     "origin_mya": 150,
     "end_mya": 0,
-    "origin_label": "~150 Ma (Late Jurassic, Heterobranchia)",
+    "origin_label": "~150 million yrs ago (Late Jurassic, Heterobranchia)",
     "end_label": "Present"
   },
   {
@@ -1934,7 +1934,7 @@
     "image_file": "assets/images/nautilus.jpg",
     "origin_mya": 500,
     "end_mya": 0,
-    "origin_label": "~500 Ma (Late Cambrian, Nautiloids)",
+    "origin_label": "~500 million yrs ago (Late Cambrian, Nautiloids)",
     "end_label": "Present"
   },
   {
@@ -1953,8 +1953,8 @@
     "image_file": "assets/images/ammonite.jpg",
     "origin_mya": 409,
     "end_mya": 66,
-    "origin_label": "~409 Ma (Early Devonian)",
-    "end_label": "~66 Ma (End-Cretaceous)"
+    "origin_label": "~409 million yrs ago (Early Devonian)",
+    "end_label": "~66 million yrs ago (End-Cretaceous)"
   },
   {
     "id": "octopus",
@@ -1972,7 +1972,7 @@
     "image_file": "assets/images/octopus.jpg",
     "origin_mya": 330,
     "end_mya": 0,
-    "origin_label": "~330 Ma (Carboniferous, Octopodiformes)",
+    "origin_label": "~330 million yrs ago (Carboniferous, Octopodiformes)",
     "end_label": "Present"
   },
   {
@@ -1991,7 +1991,7 @@
     "image_file": "assets/images/mussel.jpg",
     "origin_mya": 480,
     "end_mya": 0,
-    "origin_label": "~480 Ma (Early Ordovician, Mytilidae)",
+    "origin_label": "~480 million yrs ago (Early Ordovician, Mytilidae)",
     "end_label": "Present"
   },
   {
@@ -2010,7 +2010,7 @@
     "image_file": "assets/images/cockle.jpg",
     "origin_mya": 210,
     "end_mya": 0,
-    "origin_label": "~210 Ma (Late Triassic, Cardiidae)",
+    "origin_label": "~210 million yrs ago (Late Triassic, Cardiidae)",
     "end_label": "Present"
   },
   {
@@ -2029,8 +2029,8 @@
     "image_file": "assets/images/rudist.jpg",
     "origin_mya": 160,
     "end_mya": 66,
-    "origin_label": "~160 Ma (Late Jurassic)",
-    "end_label": "~66 Ma (End-Cretaceous)"
+    "origin_label": "~160 million yrs ago (Late Jurassic)",
+    "end_label": "~66 million yrs ago (End-Cretaceous)"
   },
   {
     "id": "moss_animal",
@@ -2048,7 +2048,7 @@
     "image_file": "assets/images/moss_animal.jpg",
     "origin_mya": 480,
     "end_mya": 0,
-    "origin_label": "~480 Ma (Early Ordovician)",
+    "origin_label": "~480 million yrs ago (Early Ordovician)",
     "end_label": "Present"
   },
   {
@@ -2067,7 +2067,7 @@
     "image_file": "assets/images/flatworm.jpg",
     "origin_mya": 550,
     "end_mya": 0,
-    "origin_label": "~550 Ma (Ediacaran, lineage)",
+    "origin_label": "~550 million yrs ago (Ediacaran, lineage)",
     "end_label": "Present"
   },
   {
@@ -2086,7 +2086,7 @@
     "image_file": "assets/images/coral.jpg",
     "origin_mya": 535,
     "end_mya": 0,
-    "origin_label": "~535 Ma (Early Cambrian, Anthozoa)",
+    "origin_label": "~535 million yrs ago (Early Cambrian, Anthozoa)",
     "end_label": "Present"
   },
   {
@@ -2105,7 +2105,7 @@
     "image_file": "assets/images/sea_anemone.jpg",
     "origin_mya": 540,
     "end_mya": 0,
-    "origin_label": "~540 Ma (Early Cambrian, Anthozoa)",
+    "origin_label": "~540 million yrs ago (Early Cambrian, Anthozoa)",
     "end_label": "Present"
   },
   {
@@ -2124,7 +2124,7 @@
     "image_file": "assets/images/jellyfish.jpg",
     "origin_mya": 505,
     "end_mya": 0,
-    "origin_label": "~505 Ma (Middle Cambrian)",
+    "origin_label": "~505 million yrs ago (Middle Cambrian)",
     "end_label": "Present"
   },
   {
@@ -2143,7 +2143,7 @@
     "image_file": "assets/images/sponge.jpg",
     "origin_mya": 660,
     "end_mya": 0,
-    "origin_label": "~660 Ma (Cryogenian)",
+    "origin_label": "~660 million yrs ago (Cryogenian)",
     "end_label": "Present"
   },
   {
@@ -2162,7 +2162,7 @@
     "image_file": "assets/images/amoeba.jpg",
     "origin_mya": 750,
     "end_mya": 0,
-    "origin_label": "~750 Ma (Neoproterozoic, Amoebozoa)",
+    "origin_label": "~750 million yrs ago (Neoproterozoic, Amoebozoa)",
     "end_label": "Present"
   },
   {
@@ -2181,7 +2181,7 @@
     "image_file": "assets/images/jelly_fungus.jpg",
     "origin_mya": 150,
     "end_mya": 0,
-    "origin_label": "~150 Ma (Jurassic, Agaricomycetes)",
+    "origin_label": "~150 million yrs ago (Jurassic, Agaricomycetes)",
     "end_label": "Present"
   },
   {
@@ -2200,7 +2200,7 @@
     "image_file": "assets/images/white_saddle.jpg",
     "origin_mya": 100,
     "end_mya": 0,
-    "origin_label": "~100 Ma (Cretaceous, Pezizales)",
+    "origin_label": "~100 million yrs ago (Cretaceous, Pezizales)",
     "end_label": "Present"
   },
   {
@@ -2219,7 +2219,7 @@
     "image_file": "assets/images/bay_bolete.jpg",
     "origin_mya": 50,
     "end_mya": 0,
-    "origin_label": "~50 Ma (Eocene, Boletaceae)",
+    "origin_label": "~50 million yrs ago (Eocene, Boletaceae)",
     "end_label": "Present"
   },
   {
@@ -2238,7 +2238,7 @@
     "image_file": "assets/images/fly_agaric.jpg",
     "origin_mya": 60,
     "end_mya": 0,
-    "origin_label": "~60 Ma (Paleocene, Amanita)",
+    "origin_label": "~60 million yrs ago (Paleocene, Amanita)",
     "end_label": "Present"
   },
   {
@@ -2257,7 +2257,7 @@
     "image_file": "assets/images/sunflower.jpg",
     "origin_mya": 50,
     "end_mya": 0,
-    "origin_label": "~50 Ma (Eocene, Asteraceae)",
+    "origin_label": "~50 million yrs ago (Eocene, Asteraceae)",
     "end_label": "Present"
   },
   {
@@ -2276,7 +2276,7 @@
     "image_file": "assets/images/hemp.jpg",
     "origin_mya": 28,
     "end_mya": 0,
-    "origin_label": "~28 Ma (Oligocene, Cannabis)",
+    "origin_label": "~28 million yrs ago (Oligocene, Cannabis)",
     "end_label": "Present"
   },
   {
@@ -2295,7 +2295,7 @@
     "image_file": "assets/images/carrot.jpg",
     "origin_mya": 60,
     "end_mya": 0,
-    "origin_label": "~60 Ma (Paleocene, Apiaceae)",
+    "origin_label": "~60 million yrs ago (Paleocene, Apiaceae)",
     "end_label": "Present"
   },
   {
@@ -2314,7 +2314,7 @@
     "image_file": "assets/images/rose.jpg",
     "origin_mya": 55,
     "end_mya": 0,
-    "origin_label": "~55 Ma (Eocene, Rosaceae)",
+    "origin_label": "~55 million yrs ago (Eocene, Rosaceae)",
     "end_label": "Present"
   },
   {
@@ -2333,7 +2333,7 @@
     "image_file": "assets/images/turkey_oak.jpg",
     "origin_mya": 56,
     "end_mya": 0,
-    "origin_label": "~56 Ma (Early Eocene, Quercus)",
+    "origin_label": "~56 million yrs ago (Early Eocene, Quercus)",
     "end_label": "Present"
   },
   {
@@ -2352,7 +2352,7 @@
     "image_file": "assets/images/tomato.jpg",
     "origin_mya": 52,
     "end_mya": 0,
-    "origin_label": "~52 Ma (Early Eocene, Solanaceae)",
+    "origin_label": "~52 million yrs ago (Early Eocene, Solanaceae)",
     "end_label": "Present"
   },
   {
@@ -2371,7 +2371,7 @@
     "image_file": "assets/images/magnolia.jpg",
     "origin_mya": 95,
     "end_mya": 0,
-    "origin_label": "~95 Ma (Late Cretaceous)",
+    "origin_label": "~95 million yrs ago (Late Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -2390,7 +2390,7 @@
     "image_file": "assets/images/lily.jpg",
     "origin_mya": 65,
     "end_mya": 0,
-    "origin_label": "~65 Ma (Paleocene, Liliaceae)",
+    "origin_label": "~65 million yrs ago (Paleocene, Liliaceae)",
     "end_label": "Present"
   },
   {
@@ -2409,7 +2409,7 @@
     "image_file": "assets/images/oat.jpg",
     "origin_mya": 66,
     "end_mya": 0,
-    "origin_label": "~66 Ma (Late Cretaceous, Poaceae)",
+    "origin_label": "~66 million yrs ago (Late Cretaceous, Poaceae)",
     "end_label": "Present"
   },
   {
@@ -2428,7 +2428,7 @@
     "image_file": "assets/images/orchid.jpg",
     "origin_mya": 80,
     "end_mya": 0,
-    "origin_label": "~80 Ma (Late Cretaceous)",
+    "origin_label": "~80 million yrs ago (Late Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -2447,7 +2447,7 @@
     "image_file": "assets/images/bay_laurel.jpg",
     "origin_mya": 100,
     "end_mya": 0,
-    "origin_label": "~100 Ma (Mid-Cretaceous, Lauraceae)",
+    "origin_label": "~100 million yrs ago (Mid-Cretaceous, Lauraceae)",
     "end_label": "Present"
   },
   {
@@ -2466,7 +2466,7 @@
     "image_file": "assets/images/water_lily.jpg",
     "origin_mya": 125,
     "end_mya": 0,
-    "origin_label": "~125 Ma (Early Cretaceous)",
+    "origin_label": "~125 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -2485,7 +2485,7 @@
     "image_file": "assets/images/welwitschia.jpg",
     "origin_mya": 112,
     "end_mya": 0,
-    "origin_label": "~112 Ma (Early Cretaceous)",
+    "origin_label": "~112 million yrs ago (Early Cretaceous)",
     "end_label": "Present"
   },
   {
@@ -2504,7 +2504,7 @@
     "image_file": "assets/images/ginkgo.jpg",
     "origin_mya": 270,
     "end_mya": 0,
-    "origin_label": "~270 Ma (Early Permian)",
+    "origin_label": "~270 million yrs ago (Early Permian)",
     "end_label": "Present"
   },
   {
@@ -2523,7 +2523,7 @@
     "image_file": "assets/images/bracken_fern.jpg",
     "origin_mya": 55,
     "end_mya": 0,
-    "origin_label": "~55 Ma (Eocene, Pteridium)",
+    "origin_label": "~55 million yrs ago (Eocene, Pteridium)",
     "end_label": "Present"
   },
   {
@@ -2542,7 +2542,7 @@
     "image_file": "assets/images/scots_pine.jpg",
     "origin_mya": 140,
     "end_mya": 0,
-    "origin_label": "~140 Ma (Early Cretaceous, Pinus)",
+    "origin_label": "~140 million yrs ago (Early Cretaceous, Pinus)",
     "end_label": "Present"
   },
   {
@@ -2561,7 +2561,7 @@
     "image_file": "assets/images/liverwort.jpg",
     "origin_mya": 470,
     "end_mya": 0,
-    "origin_label": "~470 Ma (Middle Ordovician)",
+    "origin_label": "~470 million yrs ago (Middle Ordovician)",
     "end_label": "Present"
   },
   {
@@ -2580,7 +2580,7 @@
     "image_file": "assets/images/moss.jpg",
     "origin_mya": 450,
     "end_mya": 0,
-    "origin_label": "~450 Ma (Late Ordovician)",
+    "origin_label": "~450 million yrs ago (Late Ordovician)",
     "end_label": "Present"
   },
   {
@@ -2599,7 +2599,7 @@
     "image_file": "assets/images/sea_lettuce.jpg",
     "origin_mya": 750,
     "end_mya": 0,
-    "origin_label": "~750 Ma (Neoproterozoic, Ulvophyceae)",
+    "origin_label": "~750 million yrs ago (Neoproterozoic, Ulvophyceae)",
     "end_label": "Present"
   },
   {
@@ -2618,7 +2618,7 @@
     "image_file": "assets/images/stonewort.jpg",
     "origin_mya": 440,
     "end_mya": 0,
-    "origin_label": "~440 Ma (Early Silurian)",
+    "origin_label": "~440 million yrs ago (Early Silurian)",
     "end_label": "Present"
   },
   {
@@ -2637,7 +2637,7 @@
     "image_file": "assets/images/eyelash_weed.jpg",
     "origin_mya": 1600,
     "end_mya": 0,
-    "origin_label": "~1.6 Ga (Mesoproterozoic, Red algae)",
+    "origin_label": "~1.6 billion yrs ago (Mesoproterozoic, Red algae)",
     "end_label": "Present"
   },
   {
@@ -2656,7 +2656,7 @@
     "image_file": "assets/images/archaeon.jpg",
     "origin_mya": 3500,
     "end_mya": 0,
-    "origin_label": "~3.5 Ga (Paleoarchean)",
+    "origin_label": "~3.5 billion yrs ago (Paleoarchean)",
     "end_label": "Present"
   },
   {
@@ -2675,7 +2675,7 @@
     "image_file": "assets/images/cyanobacteria.jpg",
     "origin_mya": 2700,
     "end_mya": 0,
-    "origin_label": "~2.7–3.5 Ga (Archean)",
+    "origin_label": "~2.7–3.5 billion yrs ago (Archean)",
     "end_label": "Present"
   },
   {
@@ -2694,7 +2694,7 @@
     "image_file": "assets/images/spirochaete.jpg",
     "origin_mya": 3000,
     "end_mya": 0,
-    "origin_label": "~3.0 Ga (Archean, bacterial lineage)",
+    "origin_label": "~3.0 billion yrs ago (Archean, bacterial lineage)",
     "end_label": "Present"
   }
 ]
